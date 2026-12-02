@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:50:06.007456+00:00",
+ "generated_at": "2026-12-02T21:55:05.852902+00:00",
  "counts": {
   "items": 727,
   "strong": 727,
@@ -14,7 +14,7 @@
   "firms": 635,
   "firms_blind": 118,
   "sources": 744,
-  "postings_tracked": 81061
+  "postings_tracked": 81062
  },
  "detection": {
   "mean_latency_s": 74296.4,
@@ -528,16 +528,6 @@
    "reason": "source is blocked"
   },
   {
-   "key": "workday:capitalone/wd12/Capital_One",
-   "firm": "Capital One",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 228,
-   "n_match": 7,
-   "n_off_desk": 4,
-   "reason": "source is blocked"
-  },
-  {
    "key": "workday:lseg/wd3/Careers",
    "firm": "LSEG",
    "tier": "C",
@@ -671,11 +661,11 @@
    "key": "workday:ameriprise/wd5/Ameriprise",
    "firm": "Columbia Threadneedle Investments",
    "tier": "C",
-   "kind": "off-desk-only",
+   "kind": "blocked",
    "n_total": 149,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "149 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
+   "reason": "source is blocked"
   },
   {
    "key": "workday:abglobal/wd1/alliancebernsteincareers",
@@ -701,11 +691,11 @@
    "key": "workday:greystar/wd1/International_Career_Site",
    "firm": "Greystar",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "off-desk-only",
    "n_total": 121,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "source is blocked"
+   "reason": "121 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
    "key": "oracle:fa-enor-saasfaprod1.fa.ocs.oraclecloud.com",
@@ -716,6 +706,16 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "112 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
+  },
+  {
+   "key": "workday:archgroup/wd1/Careers",
+   "firm": "Arch Insurance International",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 112,
+   "n_match": 4,
+   "n_off_desk": 16,
+   "reason": "source is blocked"
   },
   {
    "key": "jsonboard:pinpoint/cfc",
@@ -775,6 +775,16 @@
    "n_total": 107,
    "n_match": 26,
    "n_off_desk": 8,
+   "reason": "source is blocked"
+  },
+  {
+   "key": "workday:spgi/wd5/SPGI_Careers",
+   "firm": "S&P Global",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 103,
+   "n_match": 11,
+   "n_off_desk": 24,
    "reason": "source is blocked"
   },
   {
@@ -858,16 +868,6 @@
    "reason": "90 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
-   "key": "workday:trinitylifesciences/wd108/Trinity",
-   "firm": "Trinity Life Sciences",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 89,
-   "n_match": 3,
-   "n_off_desk": 7,
-   "reason": "source is blocked"
-  },
-  {
    "key": "workday:mfs/wd1/MFS-Careers",
    "firm": "MFS",
    "tier": "C",
@@ -906,6 +906,16 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "83 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
+  },
+  {
+   "key": "workday:paypal/wd1/jobs",
+   "firm": "PayPal",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 82,
+   "n_match": 9,
+   "n_off_desk": 3,
+   "reason": "source is blocked"
   },
   {
    "key": "workday:abrdn/wd3/abrdn",
@@ -1018,6 +1028,16 @@
    "reason": "72 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
+   "key": "workday:gartner/wd5/EXT",
+   "firm": "Gartner",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 71,
+   "n_match": 1,
+   "n_off_desk": 7,
+   "reason": "source is blocked"
+  },
+  {
    "key": "sitemap:https://inverto.dvinci-hr.com/sitemap.xml",
    "firm": "Inverto",
    "tier": "B",
@@ -1026,16 +1046,6 @@
    "n_match": 0,
    "n_off_desk": 1,
    "reason": "70 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
-  },
-  {
-   "key": "workday:jd/wd103/Campus_Career_Site",
-   "firm": "JINGDONG",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 69,
-   "n_match": 3,
-   "n_off_desk": 21,
-   "reason": "source is blocked"
   },
   {
    "key": "workday:barings/wd1/Barings",
@@ -1141,20 +1151,30 @@
    "key": "workday:awac/wd108/AlliedWorld_Careers",
    "firm": "Allied World",
    "tier": "C",
-   "kind": "off-desk-only",
+   "kind": "blocked",
    "n_total": 57,
    "n_match": 0,
    "n_off_desk": 2,
-   "reason": "57 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
+   "reason": "source is blocked"
   },
   {
-   "key": "workday:dowjones/wd1/Dow_Jones_Career",
-   "firm": "Dow Jones",
+   "key": "workday:ukgrantt/wd3/TraineeCareersGrantThornton",
+   "firm": "Grant Thornton",
    "tier": "C",
    "kind": "blocked",
-   "n_total": 53,
-   "n_match": 4,
-   "n_off_desk": 36,
+   "n_total": 55,
+   "n_match": 1,
+   "n_off_desk": 2,
+   "reason": "source is blocked"
+  },
+  {
+   "key": "workday:markelcorp/wd5/GlobalCareers",
+   "firm": "Markel",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 54,
+   "n_match": 2,
+   "n_off_desk": 2,
    "reason": "source is blocked"
   },
   {
@@ -1228,6 +1248,26 @@
    "reason": "source is blocked"
   },
   {
+   "key": "workday:chathamfinancial/wd501/ChathamFinancial",
+   "firm": "Chatham Financial",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 49,
+   "n_match": 2,
+   "n_off_desk": 5,
+   "reason": "source is blocked"
+  },
+  {
+   "key": "workday:aig/wd1/early_careers",
+   "firm": "AIG",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 48,
+   "n_match": 7,
+   "n_off_desk": 40,
+   "reason": "source is blocked"
+  },
+  {
    "key": "workday:hargreaveslansdown/wd3/HargreavesLansdown",
    "firm": "Hargreaves Lansdown",
    "tier": "C",
@@ -1235,6 +1275,16 @@
    "n_total": 48,
    "n_match": 0,
    "n_off_desk": 0,
+   "reason": "source is blocked"
+  },
+  {
+   "key": "workday:corebridgefinancial/wd1/CorebridgeFinancial",
+   "firm": "Corebridge",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 46,
+   "n_match": 1,
+   "n_off_desk": 1,
    "reason": "source is blocked"
   },
   {
@@ -1346,6 +1396,16 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "39 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
+  },
+  {
+   "key": "workday:everestre/wd5/careers",
+   "firm": "Everest",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 39,
+   "n_match": 2,
+   "n_off_desk": 4,
+   "reason": "source is blocked"
   },
   {
    "key": "oracle:fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com",
@@ -1461,11 +1521,11 @@
    "key": "workday:rsmuk/wd103/RSM",
    "firm": "RSM",
    "tier": "C",
-   "kind": "no-early-careers",
+   "kind": "blocked",
    "n_total": 31,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "31 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
+   "reason": "source is blocked"
   },
   {
    "key": "sitemap:https://careers.ageas.co.uk/uk/en/sitemap.xml",
@@ -1541,11 +1601,11 @@
    "key": "workday:transamerica/wd5/AUK_JobSite",
    "firm": "Aegon",
    "tier": "C",
-   "kind": "off-desk-only",
+   "kind": "blocked",
    "n_total": 26,
    "n_match": 0,
    "n_off_desk": 3,
-   "reason": "26 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
+   "reason": "source is blocked"
   },
   {
    "key": "linklist:https://www.lgtwm.com/uk-en/careers/jobs",
@@ -1585,6 +1645,16 @@
    "n_total": 25,
    "n_match": 0,
    "n_off_desk": 0,
+   "reason": "source is blocked"
+  },
+  {
+   "key": "workday:cisco/wd5/Cisco_Careers",
+   "firm": "Splunk",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 21,
+   "n_match": 13,
+   "n_off_desk": 3,
    "reason": "source is blocked"
   },
   {
@@ -1658,6 +1728,16 @@
    "reason": "source is blocked"
   },
   {
+   "key": "workday:tokiomarinekiln/wd3/TMK_Careers",
+   "firm": "Tokio Marine Kiln",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 13,
+   "n_match": 0,
+   "n_off_desk": 0,
+   "reason": "source is blocked"
+  },
+  {
    "key": "workday:grosvenor/wd3/External_careers_site_Grosvenor",
    "firm": "Grosvenor",
    "tier": "C",
@@ -1706,6 +1786,16 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "source is error"
+  },
+  {
+   "key": "workday:brownadvisory/wd1/Brown-Interns",
+   "firm": "Brown Advisory",
+   "tier": "C",
+   "kind": "blocked",
+   "n_total": 7,
+   "n_match": 5,
+   "n_off_desk": 0,
+   "reason": "source is blocked"
   },
   {
    "key": "workday:ntrs/wd1/ntcampus",
@@ -2025,7 +2115,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Accuracy's London Finance Intern opens late August to mid-September: open its BestConsultant careers page.",
-   "last_checked_by_bell": "2026-12-02T21:36:36.564125+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:26.431404+00:00",
    "last_change_detected": "2026-10-19T17:26:42.645914+00:00",
    "categories": [
     "consulting"
@@ -2049,7 +2139,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Advent's London summer internship last opened 16 September 2024, with no board of Advent's own; check Advent's site from September.",
-   "last_checked_by_bell": "2026-12-02T21:36:00.518639+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:06.116950+00:00",
    "last_change_detected": "2026-10-19T17:24:55.369347+00:00",
    "categories": [
     "private_equity"
@@ -2061,7 +2151,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open AKO Capital's careers page: it states 'We will post details of any future opportunities at the firm here'; no internship or graduate programme has been seen there or elsewhere.",
-   "last_checked_by_bell": "2026-12-02T21:38:18.958476+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:50.919662+00:00",
    "last_change_detected": "2026-10-19T18:27:08.966979+00:00",
    "categories": [
     "hedge_fund"
@@ -2073,7 +2163,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check alliacc.com for the Advisory and Funding Team Internship; last opened 31 October 2025.",
-   "last_checked_by_bell": "2026-12-02T21:36:11.742993+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:11.219013+00:00",
    "last_change_detected": "2026-10-19T17:25:14.984435+00:00",
    "categories": [
     "advisory"
@@ -2085,7 +2175,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Allianz's careers search for United Kingdom roles and look for the UK Summer Intern (last opened 22 Dec 2025).",
-   "last_checked_by_bell": "2026-12-02T21:37:24.264336+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:15.944636+00:00",
    "last_change_detected": "2026-10-19T17:27:58.331500+00:00",
    "categories": [
     "insurance"
@@ -2097,7 +2187,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Alvarez & Marsal's London summer internships (Corporate Finance last opened 4 September 2025) are on its careers site: search it for summer intern.",
-   "last_checked_by_bell": "2026-12-02T21:36:37.999859+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:27.774702+00:00",
    "last_change_detected": "2026-10-19T17:26:44.030260+00:00",
    "categories": [
     "consulting"
@@ -2169,7 +2259,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Audit Scotland's MHR iTrent vacancy search for the Summer Internship in Audit (last cycle's opened 9 Mar 2026).",
-   "last_checked_by_bell": "2026-12-02T21:38:17.589457+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:49.513981+00:00",
    "last_change_detected": "2026-10-19T17:30:25.123167+00:00",
    "categories": [
     "professional_services"
@@ -2193,7 +2283,7 @@
    "kind": "manual",
    "stage": null,
    "why": "AustralianSuper's London Intern Program (Investments and Enterprise streams) is applied for on a per-year pushapply.com campaign linked from this page; the 2026 one opened 4 February 2026.",
-   "last_checked_by_bell": "2026-12-02T21:36:17.967730+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:15.433956+00:00",
    "last_change_detected": "2026-10-19T17:25:25.520370+00:00",
    "categories": [
     "asset_manager"
@@ -2205,7 +2295,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Aventum's early-careers page for the July 2027 internship (last cycle's Underwriting Assistant Intern opened 29 Mar 2026).",
-   "last_checked_by_bell": "2026-12-02T21:38:17.585973+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:49.510593+00:00",
    "last_change_detected": "2026-10-19T17:30:25.116486+00:00",
    "categories": [
     "insurance"
@@ -2217,7 +2307,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Azets UK's current opportunities for the Corporate Finance Summer Intern (last cycle's opened 1 Oct 2025).",
-   "last_checked_by_bell": "2026-12-02T21:38:18.452102+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:50.347666+00:00",
    "last_change_detected": "2026-10-19T17:30:25.129358+00:00",
    "categories": [
     "professional_services"
@@ -2229,7 +2319,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Bain's London True North scholarships open about early March and its Associate Consultant Intern about August: open its internships and programmes page.",
-   "last_checked_by_bell": "2026-12-02T21:36:38.118372+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:27.963698+00:00",
    "last_change_detected": "2026-10-19T17:26:49.870563+00:00",
    "categories": [
     "consulting"
@@ -2254,7 +2344,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Blackfinch's 10-week Summer Internship Programme (Gloucester/Cheltenham; property, energy, ventures, investments) is advertised on its CIPHR iRecruit site linked from this page; the 2026 one opened 9 February 2026 (2025: 3 February).",
-   "last_checked_by_bell": "2026-12-02T21:36:17.971217+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:15.437420+00:00",
    "last_change_detected": "2026-10-19T17:25:25.526134+00:00",
    "categories": [
     "asset_manager"
@@ -2266,7 +2356,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Its Trainee Broker Programme (entry-level, open to non-graduates; final round at the London office) says the next application round opens in 2027.",
-   "last_checked_by_bell": "2026-12-02T21:38:31.760581+00:00",
+   "last_checked_by_bell": "2026-12-02T21:53:06.959849+00:00",
    "last_change_detected": "2026-11-10T23:41:51.909958+00:00",
    "categories": [
     "commodities"
@@ -2290,7 +2380,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Broadstone's Summer Internship Programme (last opened 10 October 2024) is posted on its Salesforce vacancy list: open it.",
-   "last_checked_by_bell": "2026-12-02T21:36:39.778905+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:29.531676+00:00",
    "last_change_detected": "2026-10-19T17:26:51.755716+00:00",
    "categories": [
     "professional_services"
@@ -2302,7 +2392,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Cabot's London Investments/Asset Management Intern (last opened 14 Nov 2025): open its careers page's Open Positions (Paylocity) and look.",
-   "last_checked_by_bell": "2026-12-02T21:35:13.849577+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:09.101581+00:00",
    "last_change_detected": "2026-10-19T17:22:32.329140+00:00",
    "categories": [
     "real_estate"
@@ -2314,7 +2404,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Capital Dynamics' London summer internships (Clean Energy, Co-Investments, Finance, Legal, PE Secondaries) are pages on www.capdyn.com/careers/, applied for by email; last cycle's closed 30 April 2026.",
-   "last_checked_by_bell": "2026-12-02T21:36:00.088970+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:05.669707+00:00",
    "last_change_detected": "2026-11-29T16:53:50.813110+00:00",
    "categories": [
     "private_equity"
@@ -2326,7 +2416,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open CBRE's careers search for the UK 2027 Summer Internship (Commercial Real Estate); last opened 27 March 2026.",
-   "last_checked_by_bell": "2026-12-02T21:36:12.251123+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:11.225033+00:00",
    "last_change_detected": "2026-10-19T17:25:16.237731+00:00",
    "categories": [
     "real_estate"
@@ -2338,7 +2428,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its Private Equity Spring Insight (London) is applied for on the firm's apptrkr campaign; last cycle 9 Dec to 22 Jan.",
-   "last_checked_by_bell": "2026-12-02T21:35:14.525754+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:09.768115+00:00",
    "last_change_detected": "2026-10-19T17:22:46.348746+00:00",
    "categories": [
     "private_equity"
@@ -2362,7 +2452,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Centre for Cities' Economic Research Internship is posted as a page under its careers section; open it about January.",
-   "last_checked_by_bell": "2026-12-02T21:37:29.043941+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:20.574088+00:00",
    "last_change_detected": "2026-10-19T17:28:39.786247+00:00",
    "categories": [
     "corporate"
@@ -2374,7 +2464,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Charles Taylor's summer internships (last opened 23 Feb 2025): open its vacancies page, filter by Internship.",
-   "last_checked_by_bell": "2026-12-02T21:35:15.182642+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:10.323041+00:00",
    "last_change_detected": "2026-10-19T17:22:47.957114+00:00",
    "categories": [
     "insurance"
@@ -2386,7 +2476,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check en.cicc.com careers for CICC UK's London Sales Trainee/Assistant; no known opening date.",
-   "last_checked_by_bell": "2026-12-02T21:36:15.190161+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:11.419126+00:00",
    "last_change_detected": "2026-10-19T17:25:19.390423+00:00",
    "categories": [
     "bank"
@@ -2422,7 +2512,7 @@
    "kind": "manual",
    "stage": null,
    "why": "CITIC CLSA's London summer internship is posted on the Workday site its careers page links; open it about September.",
-   "last_checked_by_bell": "2026-12-02T21:36:17.156797+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:14.552169+00:00",
    "last_change_detected": "2026-10-19T17:25:24.046935+00:00",
    "categories": [
     "bank"
@@ -2434,7 +2524,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open the careers page's Current vacancies (and Greenhouse EU climateinvestment, in case it returns).",
-   "last_checked_by_bell": "2026-12-02T21:35:16.641667+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:11.797942+00:00",
    "last_change_detected": "2026-10-19T17:22:50.114109+00:00",
    "categories": [
     "private_equity"
@@ -2446,7 +2536,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Corient UK (formerly Stonehage Fleming) posts its London 2027 Wealth Management Summer Intern Programme on this Dayforce candidate portal (job 911, opened 8 October 2026).",
-   "last_checked_by_bell": "2026-12-02T21:36:24.336547+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:15.988086+00:00",
    "last_change_detected": "2026-10-19T17:25:35.035330+00:00",
    "categories": [
     "asset_manager"
@@ -2458,7 +2548,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Cornerstone Research's London Summer Analyst and Spring Week are on its UK undergraduate iCIMS board: open it.",
-   "last_checked_by_bell": "2026-12-02T21:36:42.676605+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:32.509612+00:00",
    "last_change_detected": "2026-10-19T17:26:55.545260+00:00",
    "categories": [
     "consulting"
@@ -2470,7 +2560,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open C&W's GTI vacancy search (and its Workday EIC roles) for the UK Summer Internship 2027; last opened 2 February 2026 (14 February 2025 the cycle before).",
-   "last_checked_by_bell": "2026-12-02T21:36:15.186783+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:11.415766+00:00",
    "last_change_detected": "2026-10-19T17:25:19.384734+00:00",
    "categories": [
     "real_estate"
@@ -2482,7 +2572,7 @@
    "kind": "manual",
    "stage": null,
    "why": "DCL's summer internships (last opened 12 Feb 2025) are by email or form: open its work-with-us page.",
-   "last_checked_by_bell": "2026-12-02T21:35:18.374243+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:12.370730+00:00",
    "last_change_detected": "2026-10-19T17:23:00.073854+00:00",
    "categories": [
     "insurance"
@@ -2506,7 +2596,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "DWS's London summer internships are posted only on its GTI site; the 2027 intake opened 16 October 2026 (2026: 8 September 2025).",
-   "last_checked_by_bell": "2026-12-02T21:36:24.340018+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:15.991637+00:00",
    "last_change_detected": "2026-10-19T17:25:35.040781+00:00",
    "categories": [
     "asset_manager"
@@ -2518,7 +2608,7 @@
    "kind": "manual",
    "stage": null,
    "why": "E.ON's UK trading internships in Coventry (last cycle Structured Trading Intern and Short-Term Trading Intern) are posted on its SuccessFactors careers site under careers.eon.com/uk/job/: search it for 'trading intern'.",
-   "last_checked_by_bell": "2026-12-02T21:35:18.377909+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:12.374309+00:00",
    "last_change_detected": "2026-11-11T23:07:20.258612+00:00",
    "categories": [
     "commodities"
@@ -2530,7 +2620,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open enstarearlycareers.ambertrack.co.uk and careers.enstargroup.com for the London Summer Internship Programme (last opened 9 Apr 2026).",
-   "last_checked_by_bell": "2026-12-02T21:35:32.046950+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:25.960406+00:00",
    "last_change_detected": "2026-10-19T17:23:01.238900+00:00",
    "categories": [
     "insurance"
@@ -2542,7 +2632,7 @@
    "kind": "manual",
    "stage": null,
    "why": "ECP's Investment Intern is applied for by emailing a CV to info@ethicalcapitalpartners.com, as its careers page says when it opens (13 November 2025 last cycle).",
-   "last_checked_by_bell": "2026-12-02T21:36:00.528820+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:06.126984+00:00",
    "last_change_detected": "2026-10-19T17:24:55.386449+00:00",
    "categories": [
     "private_equity"
@@ -2554,7 +2644,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open First Actuarial's careers page for Internship Opportunities 2027 (last cycle's opened 9 Oct 2025).",
-   "last_checked_by_bell": "2026-12-02T21:38:10.978729+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:44.715477+00:00",
    "last_change_detected": "2026-10-19T17:29:48.472755+00:00",
    "categories": [
     "professional_services"
@@ -2566,7 +2656,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check fbnbank.co.uk/careers for FirstBank UK's Summer Internship Programme; last opened 20 January 2026.",
-   "last_checked_by_bell": "2026-12-02T21:36:16.435458+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:12.909888+00:00",
    "last_change_detected": "2026-10-19T17:25:22.319604+00:00",
    "categories": [
     "bank"
@@ -2614,7 +2704,7 @@
    "kind": "manual",
    "stage": null,
    "why": "GEP's London Consulting Intern opens about February: open its Darwinbox careers portal.",
-   "last_checked_by_bell": "2026-12-02T21:36:45.228000+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:34.594758+00:00",
    "last_change_detected": "2026-10-19T17:26:59.807598+00:00",
    "categories": [
     "consulting"
@@ -2638,7 +2728,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check gi-advisors.com for the Analyst / Analyst Internship; last opened 19 November 2025.",
-   "last_checked_by_bell": "2026-12-02T21:36:16.452907+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:12.927230+00:00",
    "last_change_detected": "2026-10-19T17:25:22.348119+00:00",
    "categories": [
     "advisory"
@@ -2650,7 +2740,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open gneiss.energy/careers for the summer internship (last opened 22 Dec 2025).",
-   "last_checked_by_bell": "2026-12-02T21:35:34.599451+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:35.840823+00:00",
    "last_change_detected": "2026-10-19T17:23:07.044644+00:00",
    "categories": [
     "advisory"
@@ -2674,7 +2764,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "Mizuho Greenhill's London summer internship opened 31 August 2026 and 25 August 2025; check Mizuho Greenhill's own pages from late August.",
-   "last_checked_by_bell": "2026-12-02T21:35:58.993120+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:04.617142+00:00",
    "last_change_detected": "2026-10-19T17:24:52.761155+00:00",
    "categories": [
     "advisory"
@@ -2686,7 +2776,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open hartreepartners.com/careers for London internships.",
-   "last_checked_by_bell": "2026-12-02T21:35:34.771193+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:37.859620+00:00",
    "last_change_detected": "2026-10-19T17:23:10.984447+00:00",
    "categories": [
     "commodities"
@@ -2698,7 +2788,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Open Howden's insight-programmes page for Adventure: Exploring Reinsurance (last opened 16 Mar 2026).",
-   "last_checked_by_bell": "2026-12-02T21:35:34.774617+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:37.863037+00:00",
    "last_change_detected": "2026-10-19T17:23:10.989949+00:00",
    "categories": [
     "insurance"
@@ -2710,7 +2800,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Hymans Robertson's vacancy site for the Summer Internship Programmes (Actuarial Consulting & Analytics; Pensions Governance & Investment Consulting), opened 1 Oct 2026 (30 Sep 2025 last cycle).",
-   "last_checked_by_bell": "2026-12-02T21:38:10.372992+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:44.075574+00:00",
    "last_change_detected": "2026-10-19T17:29:48.467027+00:00",
    "categories": [
     "professional_services"
@@ -2722,7 +2812,7 @@
    "kind": "manual",
    "stage": null,
    "why": "iAM Capital's summer internship is by email; there is no page to read.",
-   "last_checked_by_bell": "2026-12-02T21:35:34.777948+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:37.866300+00:00",
    "last_change_detected": "2026-10-19T17:23:10.995724+00:00",
    "categories": [
     "asset_manager"
@@ -2734,7 +2824,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Infinitum's internship is by email; there is no page to read.",
-   "last_checked_by_bell": "2026-12-02T21:35:35.393733+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:38.471454+00:00",
    "last_change_detected": "2026-10-19T17:23:11.821778+00:00",
    "categories": [
     "advisory"
@@ -2758,7 +2848,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check insuranceap.com for the London Investment Banking Intern; last opened 21 November 2025.",
-   "last_checked_by_bell": "2026-12-02T21:36:16.438990+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:12.913316+00:00",
    "last_change_detected": "2026-10-19T17:25:22.325494+00:00",
    "categories": [
     "advisory"
@@ -2770,7 +2860,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Kearney's London Black@Kearney Scholarship (last opened 6 February 2025) is on kearney.com/careers: open it.",
-   "last_checked_by_bell": "2026-12-02T21:37:17.088614+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:05.212079+00:00",
    "last_change_detected": "2026-10-19T17:27:34.710445+00:00",
    "categories": [
     "consulting"
@@ -2782,7 +2872,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "KPMG's insight programmes are on its own vacancy search, which bell may not filter: open the undergraduate page and look.",
-   "last_checked_by_bell": "2026-12-02T21:35:35.976813+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:41.383833+00:00",
    "last_change_detected": "2026-10-19T17:23:22.588743+00:00",
    "categories": [
     "professional_services"
@@ -2794,7 +2884,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Lansdowne's careers page, Graduate Recruitment tab: the 2027 Summer Internship Programme in London (8 weeks, graduate offers for Autumn 2028) takes CVs by email until Friday 6 November 2026; the next cycle's text replaces it there.",
-   "last_checked_by_bell": "2026-12-02T21:38:18.955025+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:50.916298+00:00",
    "last_change_detected": "2026-10-19T18:27:08.954344+00:00",
    "categories": [
     "hedge_fund"
@@ -2806,7 +2896,7 @@
    "kind": "manual",
    "stage": null,
    "why": "LaSalle's London summer internships went through Dartmouth Partners' apptrkr, opened 24 October 2025 (23 September 2024 before); the next campaign's name is unknown until it opens.",
-   "last_checked_by_bell": "2026-12-02T21:35:58.410125+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:04.017473+00:00",
    "last_change_detected": "2026-10-19T17:24:40.237564+00:00",
    "categories": [
     "real_estate"
@@ -2818,7 +2908,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open LCP's Find a role page for the Summer Internship 2027 streams (opened 5 Oct 2026; the 2026 ones 31 Aug 2025).",
-   "last_checked_by_bell": "2026-12-02T21:38:09.751965+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:43.348226+00:00",
    "last_change_detected": "2026-10-19T17:29:47.815452+00:00",
    "categories": [
     "professional_services"
@@ -2830,7 +2920,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Lockton's UK browse-jobs page (Internship / Placement) for the Insurance Summer Intern (last cycle's opened 24 Oct 2025).",
-   "last_checked_by_bell": "2026-12-02T21:38:18.455682+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:50.351129+00:00",
    "last_change_detected": "2026-10-19T17:30:25.135219+00:00",
    "categories": [
     "insurance"
@@ -2842,7 +2932,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check loizouco.com/students-graduates for the Financial Advisory Internship (apply by email); last opened 27 November 2025.",
-   "last_checked_by_bell": "2026-12-02T21:36:16.844843+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:14.238262+00:00",
    "last_change_detected": "2026-10-19T17:25:24.007149+00:00",
    "categories": [
     "advisory"
@@ -2854,7 +2944,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check longspur.com/graduate-careers-at-longspur-capital for the Summer Intern, Corporate Finance (apply by email); this cycle's opened 29 September 2026.",
-   "last_checked_by_bell": "2026-12-02T21:36:16.848446+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:14.241858+00:00",
    "last_change_detected": "2026-10-19T17:25:24.012903+00:00",
    "categories": [
     "advisory"
@@ -2866,7 +2956,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Macro Hive's Summer Internship \u2013 Sales & Trading (2026's opened 15 April 2026) has no page on the firm's own site; check macrohive.com from April.",
-   "last_checked_by_bell": "2026-12-02T21:35:36.389884+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:41.793753+00:00",
    "last_change_detected": "2026-10-19T17:23:37.465959+00:00",
    "categories": [
     "quant_fund"
@@ -2890,7 +2980,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Midland Heart's jobs site for the Management Accountant - Internship (Summer) (last cycle's opened 20 Jan 2026).",
-   "last_checked_by_bell": "2026-12-02T21:38:18.459230+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:50.354684+00:00",
    "last_change_detected": "2026-10-19T17:30:25.141020+00:00",
    "categories": [
     "corporate"
@@ -2902,7 +2992,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check mkigp.com/for-talent for the London Summer Analyst (Event-Driven/Special Situations); last opened 5 November 2025.",
-   "last_checked_by_bell": "2026-12-02T21:36:16.442629+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:12.916882+00:00",
    "last_change_detected": "2026-10-19T17:25:22.331207+00:00",
    "categories": [
     "advisory"
@@ -2914,7 +3004,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Money Maze Podcast's paid 2-4 week London internships (production of an investment podcast) are open all year, most slots in summer, applied for by email from this page; one was last dated 13 September 2024.",
-   "last_checked_by_bell": "2026-12-02T21:37:34.309123+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:25.016557+00:00",
    "last_change_detected": "2026-10-19T17:28:48.110780+00:00",
    "categories": [
     "corporate"
@@ -2938,7 +3028,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check National Bank's careers site (emplois.bnc.ca) for NBF's London investment banking summer internship; opened 13 October 2026, 26 November 2025 the cycle before.",
-   "last_checked_by_bell": "2026-12-02T21:36:16.449543+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:12.923760+00:00",
    "last_change_detected": "2026-10-19T17:25:22.342500+00:00",
    "categories": [
     "bank"
@@ -2950,7 +3040,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Natrium Capital's eight-week London summer internship in chemicals M&A (for penultimate-year Chemistry and Chemical Engineering Masters students) is announced on its careers page with a job-specification PDF; the 2026 one opened about 17-19 February 2026.",
-   "last_checked_by_bell": "2026-12-02T21:37:34.340667+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:25.042874+00:00",
    "last_change_detected": "2026-10-19T17:28:51.390974+00:00",
    "categories": [
     "advisory"
@@ -2974,7 +3064,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Ninety One's London Summer Internship Programme is posted on its careers portal (a Lumesse TalentLink widget); no known opening date for 2026.",
-   "last_checked_by_bell": "2026-12-02T21:36:35.556049+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:25.482582+00:00",
    "last_change_detected": "2026-10-19T17:26:28.240807+00:00",
    "categories": [
     "asset_manager"
@@ -2998,7 +3088,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Northwood's internships (it has a UK office) are posted on its ADP recruiting site, linked from its careers page; last cycle's Real Estate Private Equity Internship opened 29 October 2024.",
-   "last_checked_by_bell": "2026-12-02T21:36:01.372724+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:07.051583+00:00",
    "last_change_detected": "2026-10-19T17:25:00.903368+00:00",
    "categories": [
     "real_estate"
@@ -3010,7 +3100,7 @@
    "kind": "manual",
    "stage": null,
    "why": "OHA's London summer analyst programme went through Dartmouth Partners' apptrkr (opened 18 August 2025 and 24 September 2024); the next campaign's name is unknown until it opens.",
-   "last_checked_by_bell": "2026-12-02T21:35:58.404211+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:04.004184+00:00",
    "last_change_detected": "2026-10-19T17:24:35.558266+00:00",
    "categories": [
     "asset_manager"
@@ -3034,7 +3124,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Pacific AM's internships (first and second years): last opened about 17 December 2025, by a form on its internships page.",
-   "last_checked_by_bell": "2026-12-02T21:35:40.369665+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:45.325108+00:00",
    "last_change_detected": "2026-10-19T17:23:46.377310+00:00",
    "categories": [
     "asset_manager"
@@ -3046,7 +3136,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check pharus.com/careers for the London Investment Banking Summer Analyst; last opened 13 October 2025.",
-   "last_checked_by_bell": "2026-12-02T21:36:16.855377+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:14.249083+00:00",
    "last_change_detected": "2026-10-19T17:25:24.024539+00:00",
    "categories": [
     "advisory"
@@ -3058,7 +3148,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Pictet AM's London summer internships (Equities Business Management, Equities Total Return, Legal and Distribution Compliance) went through Dartmouth Partners' apptrkr, 9 February to 13 March 2026; the next campaign's name is unknown until it opens.",
-   "last_checked_by_bell": "2026-12-02T21:35:58.541072+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:04.173543+00:00",
    "last_change_detected": "2026-10-19T17:24:40.243482+00:00",
    "categories": [
     "asset_manager"
@@ -3082,7 +3172,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Polen Capital posts on a UKG (UltiPro) job board linked from this page; its Summer Internship Program last opened 11 October 2024.",
-   "last_checked_by_bell": "2026-12-02T21:36:35.703056+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:25.632171+00:00",
    "last_change_detected": "2026-10-19T17:26:33.760158+00:00",
    "categories": [
     "asset_manager"
@@ -3130,7 +3220,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Related Argent's careers page lists every role as a card: look for a summer intern (Trackr listed a 2026 Summer Intern with no date).",
-   "last_checked_by_bell": "2026-12-02T21:36:36.327354+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:26.191033+00:00",
    "last_change_detected": "2026-11-19T13:39:51.002244+00:00",
    "categories": [
     "real_estate"
@@ -3142,7 +3232,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Revolut's Internship Programme 2027 (Strategy & Operations, Data Scientist and Analyst, Software Engineer tracks; London among other offices) opened 29 May 2026 on its own careers site; last cycle's Rev-celerator programme opened 15 June 2025.",
-   "last_checked_by_bell": "2026-12-02T21:37:43.165666+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:35.810291+00:00",
    "last_change_detected": "2026-10-19T17:29:01.453386+00:00",
    "categories": [
     "tech"
@@ -3154,7 +3244,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Rockefeller's London Summer Analyst - European Institutional Sales is posted on its iCIMS site (filtered here to London); it last opened 20 November 2024.",
-   "last_checked_by_bell": "2026-12-02T21:36:36.332658+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:26.196868+00:00",
    "last_change_detected": "2026-10-19T17:26:38.723442+00:00",
    "categories": [
     "asset_manager"
@@ -3178,7 +3268,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open saltgate.com's student page and its PeopleHR board for the Summer Programme (last opened 16 Feb 2026).",
-   "last_checked_by_bell": "2026-12-02T21:35:42.267922+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:46.897511+00:00",
    "last_change_detected": "2026-10-19T17:24:02.149416+00:00",
    "categories": [
     "professional_services"
@@ -3202,7 +3292,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "SEB UK's London internships (corporate banking, structured finance, investment banking; 12-week or 6-month) are posted on this page and SEB's Lever board when open: January intake applies September/October, July summer intake applies in January, October intake applies May/June.",
-   "last_checked_by_bell": "2026-12-02T21:38:24.740734+00:00",
+   "last_checked_by_bell": "2026-12-02T21:53:00.083553+00:00",
    "last_change_detected": "2026-10-19T18:27:16.164828+00:00",
    "categories": [
     "bank"
@@ -3214,7 +3304,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Simon-Kucher's London Generalist Consulting Summer Internship opens about January: open its Cornerstone career site.",
-   "last_checked_by_bell": "2026-12-02T21:37:19.335781+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:07.364761+00:00",
    "last_change_detected": "2026-10-19T17:27:37.279463+00:00",
    "categories": [
     "consulting"
@@ -3226,7 +3316,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open singercm.com/careers for Internships / Work Experience (CVs by email).",
-   "last_checked_by_bell": "2026-12-02T21:35:42.561313+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:47.188479+00:00",
    "last_change_detected": "2026-10-19T17:24:02.659969+00:00",
    "categories": [
     "advisory"
@@ -3238,7 +3328,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check skagencapital.com for Skagen Capital's London Investment banking intern; last opened 30 October 2025.",
-   "last_checked_by_bell": "2026-12-02T21:36:16.446201+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:12.920203+00:00",
    "last_change_detected": "2026-10-19T17:25:22.336772+00:00",
    "categories": [
     "advisory"
@@ -3262,7 +3352,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Sompo's UK summer internship (opens about Oct-Nov): open its early-careers page and look.",
-   "last_checked_by_bell": "2026-12-02T21:35:42.864830+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:47.552984+00:00",
    "last_change_detected": "2026-10-19T17:24:04.261026+00:00",
    "categories": [
     "insurance"
@@ -3274,7 +3364,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Sona's apptrkr campaign (and sona-am.com) for the London Summer Intern Programme.",
-   "last_checked_by_bell": "2026-12-02T21:35:43.145154+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:47.765819+00:00",
    "last_change_detected": "2026-10-19T17:24:05.681052+00:00",
    "categories": [
     "quant_fund"
@@ -3286,7 +3376,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "Open Standard Bank's careers search (United Kingdom) for the CIB International internship; the 2027 one opened 2 October 2026 and closes 30 October.",
-   "last_checked_by_bell": "2026-12-02T21:36:16.842308+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:14.235628+00:00",
    "last_change_detected": "2026-10-19T17:25:24.000763+00:00",
    "categories": [
     "bank"
@@ -3298,7 +3388,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "Open Stifel Europe's SuccessFactors careers (company stifeleuro) for the London Investment Banking Summer Intern; last opened 27 November 2025.",
-   "last_checked_by_bell": "2026-12-02T21:36:17.150685+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:14.546244+00:00",
    "last_change_detected": "2026-10-19T17:25:24.035909+00:00",
    "categories": [
     "bank"
@@ -3310,7 +3400,7 @@
    "kind": "manual",
    "stage": null,
    "why": "STJ Advisors' Summer Internship Program 2027 is open on stjadvisors.com/careers (apply by email; closes 15 January 2027).",
-   "last_checked_by_bell": "2026-12-02T21:36:16.851972+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:14.245588+00:00",
    "last_change_detected": "2026-10-19T17:25:24.018720+00:00",
    "categories": [
     "advisory"
@@ -3322,7 +3412,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open stolt-nielsen.com/careers for the London Corporate Development & CVC internship.",
-   "last_checked_by_bell": "2026-12-02T21:35:43.252091+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:47.890460+00:00",
    "last_change_detected": "2026-10-19T17:24:05.836500+00:00",
    "categories": [
     "corporate"
@@ -3334,7 +3424,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open sucdenfinancial.com careers for London internships.",
-   "last_checked_by_bell": "2026-12-02T21:35:44.515006+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:48.938896+00:00",
    "last_change_detected": "2026-10-19T17:24:07.620216+00:00",
    "categories": [
     "commodities"
@@ -3346,7 +3436,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Tesco's Finance Internship (summer) is applied for on its GTI early-careers site; it last opened 22 September 2025.",
-   "last_checked_by_bell": "2026-12-02T21:37:46.963751+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:36.418662+00:00",
    "last_change_detected": "2026-10-19T17:29:11.098928+00:00",
    "categories": [
     "corporate"
@@ -3358,7 +3448,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Check torchpartners.com/careers for the London Summer Internship Scheme (apply by email); last dated 13 September 2024.",
-   "last_checked_by_bell": "2026-12-02T21:36:17.153307+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:14.548757+00:00",
    "last_change_detected": "2026-10-19T17:25:24.041402+00:00",
    "categories": [
     "advisory"
@@ -3370,7 +3460,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Tower Peak's postgraduate summer internship (10 weeks, London/New York) is applied for by email from its careers page, which lists Tower Peak Summer Postgraduate Internship 2027 as a mailto link; last cycle it was also on Greenhouse (17 February 2025).",
-   "last_checked_by_bell": "2026-12-02T21:36:00.522021+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:06.120334+00:00",
    "last_change_detected": "2026-10-19T17:24:55.374977+00:00",
    "categories": [
     "private_equity"
@@ -3382,7 +3472,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Uber's London Business Development Intern (last opened 29 January 2026) is posted on its careers list and applied for on its university iCIMS site.",
-   "last_checked_by_bell": "2026-12-02T21:37:48.394200+00:00",
+   "last_checked_by_bell": "2026-12-02T21:52:37.397998+00:00",
    "last_change_detected": "2026-10-19T17:29:15.087880+00:00",
    "categories": [
     "tech"
@@ -3394,7 +3484,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open last cycle's Google Form (and vericorcapital.co.uk) for the Search Fund Intern Program (last opened 30 Apr 2026).",
-   "last_checked_by_bell": "2026-12-02T21:35:47.675068+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:52.200719+00:00",
    "last_change_detected": "2026-10-19T17:24:16.556067+00:00",
    "categories": [
     "private_equity"
@@ -3406,7 +3496,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Walter Scott's Edinburgh internship opens about mid-August by email: open its careers page.",
-   "last_checked_by_bell": "2026-12-02T21:35:47.678173+00:00",
+   "last_checked_by_bell": "2026-12-02T21:50:52.204153+00:00",
    "last_change_detected": "2026-10-19T17:24:16.561766+00:00",
    "categories": [
     "asset_manager"
@@ -3418,7 +3508,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Welltower's London Summer Analyst - Real Estate Investments is posted on its UKG job board, opened 11 November 2025 (22 August 2024 before); US '27 Summer Analyst roles were up by 8 October 2026.",
-   "last_checked_by_bell": "2026-12-02T21:36:01.376622+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:07.054911+00:00",
    "last_change_detected": "2026-10-19T17:25:00.908958+00:00",
    "categories": [
     "real_estate"
@@ -3430,7 +3520,7 @@
    "kind": "manual",
    "stage": null,
    "why": "YFM's private equity summer internship was advertised through Sanctuary Graduates (a graduate recruiter), opened 20 May 2026 (3 February 2025 before); its own careers page links no board.",
-   "last_checked_by_bell": "2026-12-02T21:36:00.525516+00:00",
+   "last_checked_by_bell": "2026-12-02T21:51:06.123634+00:00",
    "last_change_detected": "2026-10-19T17:24:55.380742+00:00",
    "categories": [
     "private_equity"
@@ -8138,7 +8228,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:50"
+   "read": "2026-12-02T21:55"
   },
   {
    "firm": "Bridgewater",
@@ -8436,7 +8526,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:36"
+   "read": "2026-12-02T21:51"
   },
   {
    "firm": "Charles River Associates",
@@ -9010,7 +9100,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:49"
+   "read": "2026-12-02T21:54"
   },
   {
    "firm": "DRW",
@@ -9365,7 +9455,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:36"
+   "read": "2026-12-02T21:51"
   },
   {
    "firm": "Fidelity International",
@@ -9411,7 +9501,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:21"
+   "read": "2026-12-02T21:50"
   },
   {
    "firm": "Financial Conduct Authority",
@@ -9767,7 +9857,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:49"
+   "read": "2026-12-02T21:54"
   },
   {
    "firm": "Glencore UK",
@@ -9850,7 +9940,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:36"
+   "read": "2026-12-02T21:51"
   },
   {
    "firm": "Graham Capital",
@@ -10640,7 +10730,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:49"
+   "read": "2026-12-02T21:54"
   },
   {
    "firm": "Jump Crypto",
@@ -10656,14 +10746,14 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:49"
+   "read": "2026-12-02T21:54"
   },
   {
    "firm": "Jump Trading",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:49"
+   "read": "2026-12-02T21:54"
   },
   {
    "firm": "Jump Trading",
@@ -10802,7 +10892,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:35"
+   "read": "2026-12-02T21:50"
   },
   {
    "firm": "L'Or\u00e9al",
@@ -10980,7 +11070,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:35"
+   "read": "2026-12-02T21:50"
   },
   {
    "firm": "Liberty Global",
@@ -11060,7 +11150,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:35"
+   "read": "2026-12-02T21:50"
   },
   {
    "firm": "LionTree",
@@ -11245,7 +11335,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:35"
+   "read": "2026-12-02T21:50"
   },
   {
    "firm": "Marex",
@@ -11328,7 +11418,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:49"
+   "read": "2026-12-02T21:54"
   },
   {
    "firm": "Marshall Wace",
@@ -11592,7 +11682,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:48"
+   "read": "2026-12-02T21:50"
   },
   {
    "firm": "Moody's",
@@ -11966,7 +12056,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:35"
+   "read": "2026-12-02T21:50"
   },
   {
    "firm": "Oliver Wyman",
@@ -12146,7 +12236,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:35"
+   "read": "2026-12-02T21:50"
   },
   {
    "firm": "Palantir",
@@ -14129,7 +14219,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:50"
+   "read": "2026-12-02T21:54"
   },
   {
    "firm": "WorldQuant",
@@ -14227,14 +14317,14 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:35"
+   "read": "2026-12-02T21:50"
   },
   {
    "firm": "ZS",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T21:35"
+   "read": "2026-12-02T21:50"
   },
   {
    "firm": "ZS",
@@ -14568,7 +14658,7 @@
    "family": [
     "tech"
    ],
-   "year": null,
+   "year": "penultimate",
    "reason": "intern + engineer",
    "uk": true,
    "uk_stated": true,
@@ -24378,7 +24468,7 @@
    "family": [
     "tech"
    ],
-   "year": null,
+   "year": "penultimate",
    "reason": "intern + engineer",
    "uk": true,
    "uk_stated": true,
