@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:15:07.048947+00:00",
+ "generated_at": "2026-12-03T21:20:07.005629+00:00",
  "counts": {
   "items": 842,
   "strong": 842,
@@ -8,13 +8,13 @@
   "seen_24h": 2,
   "places": "UK, Amsterdam, Dublin, remote",
   "truncated": true,
-  "total": 2482,
+  "total": 2485,
   "truncated_uk": 22,
   "page_gone": 318,
   "firms": 894,
   "firms_blind": 215,
   "sources": 1006,
-  "postings_tracked": 83916
+  "postings_tracked": 84008
  },
  "detection": {
   "mean_latency_s": 75810.7,
@@ -431,21 +431,21 @@
    "key": "workday:statestreet/wd1/Global",
    "firm": "State Street",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 2332,
    "n_match": 49,
    "n_off_desk": 67,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:visa/wd5/Visa",
    "firm": "Visa",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 1017,
    "n_match": 24,
    "n_off_desk": 16,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "sitemap:https://www.dunelmcareers.com/live-jobs.xml",
@@ -461,11 +461,11 @@
    "key": "workday:bpinternational/wd3/bpCareers",
    "firm": "BP",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 840,
    "n_match": 18,
    "n_off_desk": 11,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "greenhouse:sumup",
@@ -501,71 +501,31 @@
    "key": "workday:invesco/wd1/IVZ",
    "firm": "Invesco",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 318,
    "n_match": 9,
    "n_off_desk": 25,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:capgroup/wd1/capitalgroupcareers",
-   "firm": "Capital Group",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 315,
-   "n_match": 6,
-   "n_off_desk": 31,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:tiaa/wd1/Search",
    "firm": "Nuveen",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 277,
    "n_match": 1,
    "n_off_desk": 1,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:fticonsulting/wd108/FTIConsultingCareers",
-   "firm": "FTI Consulting",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 257,
-   "n_match": 8,
-   "n_off_desk": 17,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:capitalone/wd12/Capital_One",
-   "firm": "Capital One",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 228,
-   "n_match": 7,
-   "n_off_desk": 4,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:pru/wd5/Careers",
-   "firm": "PGIM",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 217,
-   "n_match": 5,
-   "n_off_desk": 6,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:lseg/wd3/Careers",
    "firm": "LSEG",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 212,
    "n_match": 20,
    "n_off_desk": 14,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "linklist:https://jobs.intesasanpaolo.com/search/?q=&optionsFacetsDD_country=GB&sortColumn=referencedate&sortDirection=desc",
@@ -581,11 +541,11 @@
    "key": "workday:wellington/wd5/External",
    "firm": "Wellington",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 203,
    "n_match": 32,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "greenhouse:tide",
@@ -596,26 +556,6 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "194 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
-  },
-  {
-   "key": "workday:centrica/wd3/Centrica",
-   "firm": "Centrica Energy Trading",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 191,
-   "n_match": 4,
-   "n_off_desk": 7,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:allstate/wd5/allstate_careers",
-   "firm": "Allstate Northern Ireland",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 186,
-   "n_match": 2,
-   "n_off_desk": 12,
-   "reason": "source is blocked"
   },
   {
    "key": "greenhouse:gersonlehrmangroup",
@@ -631,11 +571,11 @@
    "key": "sitemap:https://hiscox.wd3.myworkdayjobs.com/Hiscox_External_Site/siteMap.xml",
    "firm": "Hiscox",
    "tier": "B",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 182,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "greenhouse:ripple",
@@ -646,16 +586,6 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "180 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
-  },
-  {
-   "key": "workday:tp/wd107/TP-ICAP",
-   "firm": "TP ICAP",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 173,
-   "n_match": 14,
-   "n_off_desk": 12,
-   "reason": "source is blocked"
   },
   {
    "key": "linklist:https://careers.sumer.co.uk/jobs",
@@ -681,11 +611,11 @@
    "key": "workday:ameriprise/wd5/Ameriprise",
    "firm": "Columbia Threadneedle Investments",
    "tier": "C",
-   "kind": "blocked",
-   "n_total": 149,
+   "kind": "off-desk-only",
+   "n_total": 152,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "source is blocked"
+   "reason": "152 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
    "key": "workday:abglobal/wd1/alliancebernsteincareers",
@@ -711,11 +641,11 @@
    "key": "workday:greystar/wd1/International_Career_Site",
    "firm": "Greystar",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 121,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "linklist:https://www.ajbell.co.uk/group/careers/vacancies",
@@ -741,11 +671,21 @@
    "key": "workday:archgroup/wd1/Careers",
    "firm": "Arch Insurance International",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 114,
    "n_match": 4,
    "n_off_desk": 17,
-   "reason": "source is blocked"
+   "reason": "source is error"
+  },
+  {
+   "key": "workday:forvismazarsuk/wd107/FM_1",
+   "firm": "Forvis Mazars",
+   "tier": "C",
+   "kind": "off-desk-only",
+   "n_total": 112,
+   "n_match": 0,
+   "n_off_desk": 3,
+   "reason": "112 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
    "key": "jsonboard:pinpoint/cfc",
@@ -761,21 +701,11 @@
    "key": "workday:ankura/wd5/Ankura",
    "firm": "Ankura",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 110,
    "n_match": 16,
    "n_off_desk": 9,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:forvismazarsuk/wd107/FM_1",
-   "firm": "Forvis Mazars",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 109,
-   "n_match": 0,
-   "n_off_desk": 3,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "linklist:https://jobs.ebrd.com/search/?q=&sortColumn=referencedate&sortDirection=desc",
@@ -791,51 +721,31 @@
    "key": "workday:cmegroup/wd1/cme_careers",
    "firm": "CME Group",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 107,
    "n_match": 26,
    "n_off_desk": 8,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:spgi/wd5/SPGI_Careers",
-   "firm": "S&P Global",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 103,
-   "n_match": 11,
-   "n_off_desk": 24,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:expedia/wd108/private",
    "firm": "Expedia",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 102,
    "n_match": 5,
    "n_off_desk": 2,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:cibc/wd3/campus",
-   "firm": "CIBC Capital Markets",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 101,
-   "n_match": 15,
-   "n_off_desk": 41,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:hl/wd1/Campus",
    "firm": "Houlihan Lokey",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 99,
    "n_match": 84,
    "n_off_desk": 7,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "sitemap:https://careers.investec.co.uk/jobs/sitemap.xml",
@@ -851,11 +761,11 @@
    "key": "workday:thinkbrg/wd5/BRG_External_Career_Site",
    "firm": "BRG",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 97,
    "n_match": 4,
    "n_off_desk": 2,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "linklist:https://careers.smartrecruiters.com/Wise/api/more?type=location&value=London%2C%20GB&page=0",
@@ -866,16 +776,6 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "92 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
-  },
-  {
-   "key": "workday:gevernova/wd5/Vernova_ExternalSite",
-   "firm": "GE Vernova",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 92,
-   "n_match": 26,
-   "n_off_desk": 42,
-   "reason": "source is blocked"
   },
   {
    "key": "greenhouse:alphafmcroles",
@@ -898,44 +798,14 @@
    "reason": "90 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
-   "key": "workday:trinitylifesciences/wd108/Trinity",
-   "firm": "Trinity Life Sciences",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 89,
-   "n_match": 3,
-   "n_off_desk": 7,
-   "reason": "source is blocked"
-  },
-  {
    "key": "workday:cboe/wd1/External_Career_CBOE",
    "firm": "Cboe Global Markets",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 86,
    "n_match": 6,
    "n_off_desk": 5,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:mfs/wd1/MFS-Careers",
-   "firm": "MFS",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 86,
-   "n_match": 1,
-   "n_off_desk": 5,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:bmo/wd3/Campus",
-   "firm": "BMO Capital Markets",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 84,
-   "n_match": 39,
-   "n_off_desk": 24,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "linklist:https://ukcareers-fishercareers.icims.com/jobs/search?ss=1&in_iframe=1",
@@ -946,16 +816,6 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "83 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
-  },
-  {
-   "key": "workday:paypal/wd1/jobs",
-   "firm": "PayPal",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 83,
-   "n_match": 10,
-   "n_off_desk": 3,
-   "reason": "source is blocked"
   },
   {
    "key": "workday:abrdn/wd3/abrdn",
@@ -991,71 +851,61 @@
    "key": "workday:lombardodier/wd3/Lombard_Odier_Careers",
    "firm": "Lombard Odier",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 77,
    "n_match": 26,
    "n_off_desk": 5,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:nb/wd1/NBCareers",
    "firm": "Neuberger Berman",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 77,
    "n_match": 2,
    "n_off_desk": 3,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:carlyle/wd1/Carlyle",
    "firm": "The Carlyle Group",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 76,
    "n_match": 0,
    "n_off_desk": 6,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:woodmac/wd3/woodmaccareers",
    "firm": "Wood Mackenzie",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 76,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:athene/wd5/apollononpubliccareersite",
-   "firm": "Apollo Global Management",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 75,
-   "n_match": 9,
-   "n_off_desk": 7,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:guidehouse/wd1/External",
    "firm": "Guidehouse",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 74,
    "n_match": 7,
    "n_off_desk": 5,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:juliusbaer/wd3/External",
    "firm": "Julius Baer",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 74,
    "n_match": 4,
    "n_off_desk": 6,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "greenhouse:cclfg",
@@ -1081,11 +931,11 @@
    "key": "workday:gartner/wd5/EXT",
    "firm": "Gartner",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 71,
    "n_match": 1,
    "n_off_desk": 7,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "sitemap:https://inverto.dvinci-hr.com/sitemap.xml",
@@ -1098,16 +948,6 @@
    "reason": "70 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
-   "key": "workday:jd/wd103/Campus_Career_Site",
-   "firm": "JINGDONG",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 69,
-   "n_match": 3,
-   "n_off_desk": 21,
-   "reason": "source is blocked"
-  },
-  {
    "key": "oracle:eoff.fa.em1.ukg.oraclecloud.com",
    "firm": "Bank of England",
    "tier": "C",
@@ -1118,34 +958,24 @@
    "reason": "62 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
-   "key": "workday:barings/wd1/Barings",
-   "firm": "Barings",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 62,
-   "n_match": 2,
-   "n_off_desk": 2,
-   "reason": "source is blocked"
-  },
-  {
    "key": "workday:polypipe/wd103/Careers",
    "firm": "Genuit Group",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 62,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:troweprice/wd5/TRowePriceInternational",
    "firm": "T. Rowe Price",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "off-desk-only",
    "n_total": 62,
    "n_match": 0,
    "n_off_desk": 3,
-   "reason": "source is blocked"
+   "reason": "62 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
    "key": "jsonboard:bnp-uk/careers.bnpparibas.co.uk",
@@ -1171,11 +1001,11 @@
    "key": "workday:equinor/wd3/EQNR",
    "firm": "Equinor",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 61,
    "n_match": 6,
    "n_off_desk": 1,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "linklist:https://gpfs.breezy.hr/",
@@ -1186,16 +1016,6 @@
    "n_match": 0,
    "n_off_desk": 2,
    "reason": "59 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
-  },
-  {
-   "key": "workday:dimensional/wd5/DFA_Careers",
-   "firm": "Dimensional",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 59,
-   "n_match": 3,
-   "n_off_desk": 6,
-   "reason": "source is blocked"
   },
   {
    "key": "lever:zopa",
@@ -1211,61 +1031,31 @@
    "key": "workday:awac/wd108/AlliedWorld_Careers",
    "firm": "Allied World",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 57,
    "n_match": 0,
    "n_off_desk": 2,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:cambridgeassociates/wd5/Cambridge_Associates",
-   "firm": "Cambridge Associates",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 57,
-   "n_match": 5,
-   "n_off_desk": 2,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:ukgrantt/wd3/TraineeCareersGrantThornton",
-   "firm": "Grant Thornton",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 55,
-   "n_match": 1,
-   "n_off_desk": 2,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:hamiltonlane/wd108/Search",
    "firm": "Hamilton Lane",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "off-desk-only",
    "n_total": 54,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:markelcorp/wd5/GlobalCareers",
-   "firm": "Markel",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 54,
-   "n_match": 2,
-   "n_off_desk": 2,
-   "reason": "source is blocked"
+   "reason": "54 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
    "key": "workday:dowjones/wd1/Dow_Jones_Career",
    "firm": "Dow Jones",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 53,
    "n_match": 4,
    "n_off_desk": 36,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "greenhouse:stxgroup",
@@ -1291,11 +1081,11 @@
    "key": "workday:vanguard/wd5/vanguard_external",
    "firm": "Vanguard",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 52,
    "n_match": 4,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "jsonboard:sitehub/jobs.carterjonas.co.uk/6475dc9a2ba2467dda3b2b62",
@@ -1331,51 +1121,21 @@
    "key": "workday:baincapital/wd1/External_Public",
    "firm": "Bain Capital",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 49,
    "n_match": 2,
    "n_off_desk": 2,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:chathamfinancial/wd501/ChathamFinancial",
-   "firm": "Chatham Financial",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 49,
-   "n_match": 2,
-   "n_off_desk": 5,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:aig/wd1/early_careers",
-   "firm": "AIG",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 48,
-   "n_match": 7,
-   "n_off_desk": 40,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:hargreaveslansdown/wd3/HargreavesLansdown",
    "firm": "Hargreaves Lansdown",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 48,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:corebridgefinancial/wd1/CorebridgeFinancial",
-   "firm": "Corebridge",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 46,
-   "n_match": 1,
-   "n_off_desk": 1,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "oracle:hcxs.fa.us2.oraclecloud.com",
@@ -1401,11 +1161,11 @@
    "key": "workday:ig/wd103/EXT_IG",
    "firm": "IG Group",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 45,
    "n_match": 1,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "linklist:https://www.smartrecruiters.com/Vitol",
@@ -1421,11 +1181,11 @@
    "key": "workday:mastercard/wd1/Campus",
    "firm": "Mastercard",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 44,
    "n_match": 9,
    "n_off_desk": 21,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "greenhouse:adaptivefinancialconsulting",
@@ -1498,16 +1258,6 @@
    "reason": "39 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
-   "key": "workday:everestre/wd5/careers",
-   "firm": "Everest",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 39,
-   "n_match": 2,
-   "n_off_desk": 4,
-   "reason": "source is blocked"
-  },
-  {
    "key": "oracle:fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com",
    "firm": "Chubb",
    "tier": "B",
@@ -1541,11 +1291,11 @@
    "key": "workday:factset/wd108/FactSetCareers",
    "firm": "FactSet",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 37,
    "n_match": 0,
    "n_off_desk": 12,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "sitemap:https://careers.colliers.com/vacanciessitemap.xml",
@@ -1598,6 +1348,16 @@
    "reason": "33 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
+   "key": "workday:awepeople/wd3/External_Careers",
+   "firm": "AWE",
+   "tier": "C",
+   "kind": "no-early-careers",
+   "n_total": 33,
+   "n_match": 0,
+   "n_off_desk": 0,
+   "reason": "33 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
+  },
+  {
    "key": "greenhouse:geniussports",
    "firm": "Genius Sports",
    "tier": "B",
@@ -1621,11 +1381,11 @@
    "key": "workday:robeco/wd3/robecoexternalcareers",
    "firm": "Robeco",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 32,
    "n_match": 3,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "linklist:https://careers.7im.co.uk/vacancies/vacancy-search-results.aspx",
@@ -1651,51 +1411,41 @@
    "key": "workday:pjtpartners/wd1/Students",
    "firm": "PJT Partners",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 31,
    "n_match": 20,
    "n_off_desk": 9,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:rsmuk/wd103/RSM",
    "firm": "RSM",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 31,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:frontiereconomics/wd3/Frontier_Economics_Careers",
    "firm": "Frontier Economics",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "off-desk-only",
    "n_total": 30,
    "n_match": 0,
    "n_off_desk": 15,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:peak6group/wd1/peak6",
-   "firm": "PEAK6",
-   "tier": "B",
-   "kind": "blocked",
-   "n_total": 30,
-   "n_match": 3,
-   "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "30 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
    "key": "workday:td/wd3/TD_Bank_Careers",
    "firm": "TD Securities",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 30,
    "n_match": 14,
    "n_off_desk": 2,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "linklist:https://careers-hines.icims.com/jobs/search?ss=1&in_iframe=1&searchLocation=13702--London",
@@ -1708,24 +1458,14 @@
    "reason": "29 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
-   "key": "workday:pnc/wd5/HarrisWilliams",
-   "firm": "Harris Williams",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 29,
-   "n_match": 7,
-   "n_off_desk": 2,
-   "reason": "source is blocked"
-  },
-  {
    "key": "workday:patrizia/wd502/PATRIZIA",
    "firm": "Patrizia",
    "tier": "C",
-   "kind": "blocked",
-   "n_total": 28,
+   "kind": "no-early-careers",
+   "n_total": 29,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "29 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
    "key": "linklist:https://www.smartrecruiters.com/metgroup",
@@ -1741,11 +1481,11 @@
    "key": "workday:cmcmarkets/wd3/CMC_Markets_Careers",
    "firm": "CMC Markets",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 27,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "linklist:https://www.earlycareers.networkrail.co.uk/role-search/?search=1",
@@ -1761,11 +1501,11 @@
    "key": "workday:transamerica/wd5/AUK_JobSite",
    "firm": "Aegon",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 26,
    "n_match": 0,
    "n_off_desk": 3,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "greenhouse:eqvilentjobs",
@@ -1798,214 +1538,104 @@
    "reason": "25 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
-   "key": "workday:awepeople/wd3/External_Careers",
-   "firm": "AWE",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 25,
-   "n_match": 0,
-   "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:expedia/wd108/search",
-   "firm": "Expedia",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 25,
-   "n_match": 5,
-   "n_off_desk": 5,
-   "reason": "source is blocked"
-  },
-  {
    "key": "workday:sixthstreet/wd1/sixthstreetcareers",
    "firm": "Sixth Street",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 25,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:alpiq/wd103/AlpiqWorkdayExternalCareers",
    "firm": "Alpiq",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 23,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:vhr_orbis/wd3/Orbis_Careers",
-   "firm": "Orbis",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 22,
-   "n_match": 2,
-   "n_off_desk": 1,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:cisco/wd5/Cisco_Careers",
-   "firm": "Splunk",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 21,
-   "n_match": 13,
-   "n_off_desk": 3,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:flutterbe/wd3/Group_External",
    "firm": "Flutter",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 21,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:guggenheim/wd1/Guggenheim_Careers_Campus",
-   "firm": "Guggenheim Partners",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 20,
-   "n_match": 19,
-   "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:jupiteram/wd3/jupiter_careers",
    "firm": "Jupiter Fund Management",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 20,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:leerink/wd5/leerinkpartners",
-   "firm": "Leerink Partners",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 20,
-   "n_match": 3,
-   "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:just/wd3/JUST_External",
    "firm": "Just Group",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 19,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:conocophillips/wd1/External",
-   "firm": "ConocoPhillips",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 18,
-   "n_match": 2,
-   "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:edftrading/wd1/EDFTrading",
-   "firm": "EDF Trading",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 16,
-   "n_match": 5,
-   "n_off_desk": 5,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:viterra/wd3/External-CAN",
-   "firm": "Viterra",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 15,
-   "n_match": 0,
-   "n_off_desk": 1,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:americancentury/wd5/AmericanCenturyInvestments",
    "firm": "American Century Investments",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 14,
    "n_match": 2,
    "n_off_desk": 1,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:gunvor/wd3/Gunvor_Careers",
    "firm": "Gunvor",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 14,
    "n_match": 7,
    "n_off_desk": 1,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:tokiomarinekiln/wd3/TMK_Careers",
-   "firm": "Tokio Marine Kiln",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 13,
-   "n_match": 0,
-   "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:grosvenor/wd3/External_careers_site_Grosvenor",
    "firm": "Grosvenor",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 12,
    "n_match": 1,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:aviva/wd1/Aviva_Investors_External",
    "firm": "Aviva Investors",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 11,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:baird/wd1/Careers",
-   "firm": "Baird",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 9,
-   "n_match": 0,
-   "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:trafigura/wd3/TrafiguraCareerSite",
    "firm": "Trafigura",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 8,
    "n_match": 1,
    "n_off_desk": 1,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "sitemap:https://systematica.pinpointhq.com/sitemap",
@@ -2021,41 +1651,31 @@
    "key": "workday:brownadvisory/wd1/Brown-Interns",
    "firm": "Brown Advisory",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 7,
    "n_match": 5,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:ntrs/wd1/ntcampus",
    "firm": "Northern Trust",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 6,
    "n_match": 0,
    "n_off_desk": 2,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:cerberus/wd1/CerberusCareers",
    "firm": "Cerberus Capital Management",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 5,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:sculptor/wd12/Sculptor_External_Career_Site",
-   "firm": "Sculptor Capital Management",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 4,
-   "n_match": 1,
-   "n_off_desk": 1,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "greenhouse:kronosresearch",
@@ -2071,71 +1691,41 @@
    "key": "workday:bailliegifford/wd3/BaillieGiffordEarlyCareers",
    "firm": "Baillie Gifford",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 3,
    "n_match": 2,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:freepoint/wd12/Freepoint_Commodities",
    "firm": "Freepoint Commodities",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 3,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:cdpq/wd10/CDPQ-recrutement-universitaire",
-   "firm": "CDPQ",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 2,
-   "n_match": 0,
-   "n_off_desk": 2,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:flutterbe/wd3/FlutterUKI_External",
    "firm": "Flutter",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 2,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "workday:oaktree/wd1/Oaktree",
    "firm": "Oaktree Capital Management",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 2,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:americancentury/wd5/AvantisCareers",
-   "firm": "American Century Investments",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 1,
-   "n_match": 0,
-   "n_off_desk": 0,
-   "reason": "source is blocked"
-  },
-  {
-   "key": "workday:virtus/wd5/VirtusCareers",
-   "firm": "AlphaSimplex",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 1,
-   "n_match": 0,
-   "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "greenhouse:akayshaenergy",
@@ -2471,11 +2061,11 @@
    "key": "workday:empower/wd12/PanAgora",
    "firm": "PanAgora",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "empty",
    "n_total": 0,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "board is empty"
   },
   {
    "key": "workday:hkex/wd3/HKEXCareerPage",
@@ -2556,7 +2146,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Adam Smith Institute's summer internships: the page gains an Apply here form link when they open, about January (closed 1 March 2026).",
-   "last_checked_by_bell": "2026-12-03T21:00:03.252933+00:00",
+   "last_checked_by_bell": "2026-12-03T21:18:39.209329+00:00",
    "last_change_detected": "2026-10-19T17:15:04.292970+00:00",
    "categories": [
     "corporate"
@@ -2664,7 +2254,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Amazon's UK Spring Technology Insights: open its university programmes page and look.",
-   "last_checked_by_bell": "2026-12-03T21:00:04.561158+00:00",
+   "last_checked_by_bell": "2026-12-03T21:18:40.642164+00:00",
    "last_change_detected": "2026-10-19T17:15:23.953610+00:00",
    "categories": [
     "tech"
@@ -2689,7 +2279,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "APR's Actuarial Insight Programme opens 19 Oct 2026 and closes 16 Nov 2026, on a form on aprllp.com.",
-   "last_checked_by_bell": "2026-12-03T21:00:10.301208+00:00",
+   "last_checked_by_bell": "2026-12-03T21:18:42.078286+00:00",
    "last_change_detected": "2026-10-17T14:30:24.172386+00:00",
    "categories": [
     "insurance"
@@ -2713,7 +2303,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its insight day (last cycle 8 March) is expected on its apptrkr campaign, which bell reads since 2026-10-15 but has not yet seen it on: open it and look.",
-   "last_checked_by_bell": "2026-12-03T21:00:10.310683+00:00",
+   "last_checked_by_bell": "2026-12-03T21:18:42.081782+00:00",
    "last_change_detected": "2026-10-14T09:45:09.192530+00:00",
    "categories": [
     "advisory"
@@ -2833,7 +2423,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "Applications through the firm's own form; no vacancy list.",
-   "last_checked_by_bell": "2026-12-03T21:00:24.207784+00:00",
+   "last_checked_by_bell": "2026-12-03T21:18:54.918184+00:00",
    "last_change_detected": "2026-11-08T00:00:45.369478+00:00",
    "categories": [
     "crypto_mm",
@@ -2894,7 +2484,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Open britishland.com/careers/early-careers and /search-apply for the Insight Programme (last opened 27 January 2026).",
-   "last_checked_by_bell": "2026-12-03T21:01:28.444253+00:00",
+   "last_checked_by_bell": "2026-12-03T21:19:51.756074+00:00",
    "last_change_detected": "2026-10-16T20:31:54.644600+00:00",
    "categories": [
     "real_estate"
@@ -2978,7 +2568,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "No board bell can read: applications go through an upload form and an agency's tracker.",
-   "last_checked_by_bell": "2026-12-03T21:01:29.499193+00:00",
+   "last_checked_by_bell": "2026-12-03T21:19:52.648281+00:00",
    "last_change_detected": "2026-10-09T09:45:58.732955+00:00",
    "categories": [
     "advisory"
@@ -3050,7 +2640,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "Citadel's London internships and Discover Citadel (its first-year programme) are on www.citadel.com/careers/ (programmes under /careers/programs-and-events/): open it and look for this cycle's roles.",
-   "last_checked_by_bell": "2026-12-03T21:01:31.279448+00:00",
+   "last_checked_by_bell": "2026-12-03T21:19:54.255097+00:00",
    "last_change_detected": "2026-09-07T17:27:52.536866+00:00",
    "categories": [
     "quant_fund"
@@ -3062,7 +2652,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "Citadel Securities' London internships and Discover Citadel Securities are on www.citadelsecurities.com/careers/: open it and look for this cycle's roles.",
-   "last_checked_by_bell": "2026-12-03T21:01:41.525920+00:00",
+   "last_checked_by_bell": "2026-12-03T21:20:04.900587+00:00",
    "last_change_detected": "2026-09-07T17:27:52.537398+00:00",
    "categories": [
     "prop"
@@ -9649,7 +9239,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T10:45"
+   "read": "2026-12-03T21:15"
   },
   {
    "firm": "Allstate Northern Ireland",
@@ -9740,7 +9330,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:00"
+   "read": "2026-12-03T21:18"
   },
   {
    "firm": "Amazon",
@@ -9785,7 +9375,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:00"
+   "read": "2026-12-03T21:18"
   },
   {
    "firm": "American Express",
@@ -10381,7 +9971,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:00"
+   "read": "2026-12-03T21:18"
   },
   {
    "firm": "Barclays",
@@ -10447,7 +10037,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-01T23:01"
+   "read": "2026-12-03T21:15"
   },
   {
    "firm": "Barings",
@@ -10485,7 +10075,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:00"
+   "read": "2026-12-03T21:19"
   },
   {
    "firm": "BCG",
@@ -10522,7 +10112,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:00"
+   "read": "2026-12-03T21:19"
   },
   {
    "firm": "BDO",
@@ -10900,7 +10490,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:15"
+   "read": "2026-12-03T21:20"
   },
   {
    "firm": "Bridgewater",
@@ -11100,7 +10690,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:01"
+   "read": "2026-12-03T21:19"
   },
   {
    "firm": "Capula",
@@ -11222,7 +10812,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:01"
+   "read": "2026-12-03T21:19"
   },
   {
    "firm": "Charles River Associates",
@@ -11330,7 +10920,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:01"
+   "read": "2026-12-03T21:19"
   },
   {
    "firm": "CIBC Capital Markets",
@@ -11359,7 +10949,7 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T22:01"
+   "read": "2026-12-03T21:15"
   },
   {
    "firm": "Cinven",
@@ -11529,7 +11119,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-02T22:47"
+   "read": "2026-12-03T21:15"
   },
   {
    "firm": "Compass Lexecon",
@@ -11856,7 +11446,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:15"
+   "read": "2026-12-03T21:20"
   },
   {
    "firm": "DRW",
@@ -12392,7 +11982,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-01T23:03"
+   "read": "2026-12-03T21:16"
   },
   {
    "firm": "Franklin Templeton",
@@ -12414,7 +12004,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-01T23:03"
+   "read": "2026-12-03T21:16"
   },
   {
    "firm": "FT Partners",
@@ -12571,14 +12161,14 @@
    "cycle": 2027,
    "state": "open",
    "first": "2026-10-19T17:27",
-   "open": 10,
-   "unlisted": 10,
+   "open": 11,
+   "unlisted": 11,
    "unlisted_in": [
     "Bellevue",
     "Niskayuna",
     "Charleroi"
    ],
-   "unlisted_url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Power-Electronics---Summer-2027_R5059984-2",
+   "unlisted_url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Atlanta/GE-Vernova-SCS-Functional-Advisory-AVR-Analyst-Intern_R5056511-2",
    "witnessed": false
   },
   {
@@ -12659,7 +12249,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:14"
+   "read": "2026-12-03T21:19"
   },
   {
    "firm": "Glencore UK",
@@ -13035,7 +12625,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-01T23:07"
+   "read": "2026-12-03T21:16"
   },
   {
    "firm": "Howden",
@@ -13602,7 +13192,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:14"
+   "read": "2026-12-03T21:19"
   },
   {
    "firm": "Jump Crypto",
@@ -13618,14 +13208,14 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:14"
+   "read": "2026-12-03T21:19"
   },
   {
    "firm": "Jump Trading",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:14"
+   "read": "2026-12-03T21:19"
   },
   {
    "firm": "Jump Trading",
@@ -14321,7 +13911,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:14"
+   "read": "2026-12-03T21:19"
   },
   {
    "firm": "Marshall Wace",
@@ -14482,9 +14072,14 @@
    "firm": "MFS",
    "stage": "intern",
    "cycle": 2027,
-   "state": "closed",
+   "state": "open",
    "first": "2026-10-19T17:23",
-   "last": "2026-11-13T11:26",
+   "open": 1,
+   "unlisted": 1,
+   "unlisted_in": [
+    "Boston"
+   ],
+   "unlisted_url": "https://mfs.wd1.myworkdayjobs.com/en-US/MFS-Careers/job/Boston/Summer-2027-Corporate-Finance-Intern--June-August-_MFS-232054",
    "witnessed": false
   },
   {
@@ -15381,7 +14976,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T08:04"
+   "read": "2026-12-03T21:16"
   },
   {
    "firm": "PIMCO",
@@ -16184,7 +15779,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T08:20"
+   "read": "2026-12-03T21:17"
   },
   {
    "firm": "Sculptor Capital Management",
@@ -16769,14 +16364,14 @@
    "cycle": 2027,
    "state": "open",
    "first": "2026-10-19T17:24",
-   "open": 19,
-   "unlisted": 17,
+   "open": 20,
+   "unlisted": 18,
    "unlisted_in": [
     "Singapore-CapitaSky",
     "Australia-New South Wales-Sydney",
     "Indonesia-Jakarta"
    ],
-   "unlisted_url": "https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213",
+   "unlisted_url": "https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/Singapore-CapitaSky/Research-Engineer-Intern_R108314",
    "witnessed": false
   },
   {
@@ -17455,7 +17050,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T21:14"
+   "read": "2026-12-03T21:19"
   },
   {
    "firm": "WorldQuant",
