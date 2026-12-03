@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:25:07.146860+00:00",
+ "generated_at": "2026-12-03T10:30:13.045137+00:00",
  "counts": {
   "items": 846,
   "strong": 846,
@@ -12,14 +12,14 @@
   "truncated_uk": 22,
   "page_gone": 315,
   "firms": 894,
-  "firms_blind": 214,
-  "sources": 1006,
-  "postings_tracked": 83369
+  "firms_blind": 215,
+  "sources": 1005,
+  "postings_tracked": 83372
  },
  "detection": {
-  "mean_latency_s": 74994.3,
-  "median_latency_s": 530.7,
-  "sampled": 579,
+  "mean_latency_s": 75123.6,
+  "median_latency_s": 530.8,
+  "sampled": 578,
   "by_tier": {
    "A": {
     "mean_latency_s": 4431.6,
@@ -34,10 +34,10 @@
     "sampled": 457
    },
    "C": {
-    "mean_latency_s": 23902.8,
-    "median_latency_s": 542.2,
+    "mean_latency_s": 24284.1,
+    "median_latency_s": 586.8,
     "under_60s": 20,
-    "sampled": 63
+    "sampled": 62
    }
   },
   "watch": {
@@ -689,11 +689,11 @@
    "key": "workday:abglobal/wd1/alliancebernsteincareers",
    "firm": "AllianceBernstein",
    "tier": "C",
-   "kind": "blocked",
-   "n_total": 133,
+   "kind": "no-early-careers",
+   "n_total": 136,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "136 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
    "key": "eightfold:astrazeneca.eightfold.ai",
@@ -959,11 +959,11 @@
    "key": "workday:abrdn/wd3/abrdn",
    "firm": "abrdn",
    "tier": "C",
-   "kind": "blocked",
+   "kind": "no-early-careers",
    "n_total": 79,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is blocked"
+   "reason": "79 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
    "key": "oracle:eeho.fa.us2.oraclecloud.com",
@@ -1364,16 +1364,6 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "45 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
-  },
-  {
-   "key": "workday:alantra/wd3/Alantra",
-   "firm": "Alantra",
-   "tier": "C",
-   "kind": "blocked",
-   "n_total": 45,
-   "n_match": 10,
-   "n_off_desk": 2,
-   "reason": "source is blocked"
   },
   {
    "key": "workday:ig/wd103/EXT_IG",
@@ -2404,16 +2394,6 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "board is empty"
-  },
-  {
-   "key": "linklist:https://www.ldc.com/careers/join-ldc/",
-   "firm": "Louis Dreyfus Company",
-   "tier": "C",
-   "kind": "never-fetched",
-   "n_total": 0,
-   "n_match": 0,
-   "n_off_desk": 0,
-   "reason": "never fetched successfully"
   },
   {
    "key": "linklist:https://www.worldquant.com/brain/iqc/",
@@ -3947,6 +3927,18 @@
    "last_change_detected": "2026-12-02T23:09:22.599402+00:00",
    "categories": [
     "quant_fund"
+   ]
+  },
+  {
+   "firm": "Louis Dreyfus Company",
+   "url": "https://www.ldc.com/careers/graduates/",
+   "kind": "manual",
+   "stage": null,
+   "why": "LDC's graduate and trainee intakes (titles such as Trainee - Trade Desk G&O, Commercial Trainee, Merchandising Intern) are posted on ldc.com/careers/join-ldc/; search it for trainee, intern and graduate, and check for any London or UK role.",
+   "last_checked_by_bell": null,
+   "last_change_detected": null,
+   "categories": [
+    "commodities"
    ]
   },
   {
@@ -7516,6 +7508,13 @@
    ],
    "slug": "los-angeles-capital-management"
   },
+  "Louis Dreyfus Company": {
+   "type": "commodities",
+   "categories": [
+    "commodities"
+   ],
+   "slug": "louis-dreyfus-company"
+  },
   "M&G Investments": {
    "type": "funds",
    "categories": [
@@ -10860,7 +10859,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T10:25"
+   "read": "2026-12-03T10:30"
   },
   {
    "firm": "Bridgewater",
@@ -11816,7 +11815,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T10:25"
+   "read": "2026-12-03T10:30"
   },
   {
    "firm": "DRW",
@@ -12624,7 +12623,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T10:24"
+   "read": "2026-12-03T10:30"
   },
   {
    "firm": "Glencore UK",
@@ -13567,7 +13566,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T10:24"
+   "read": "2026-12-03T10:29"
   },
   {
    "firm": "Jump Crypto",
@@ -13583,14 +13582,14 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T10:24"
+   "read": "2026-12-03T10:29"
   },
   {
    "firm": "Jump Trading",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T10:24"
+   "read": "2026-12-03T10:29"
   },
   {
    "firm": "Jump Trading",
@@ -14286,7 +14285,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T10:24"
+   "read": "2026-12-03T10:29"
   },
   {
    "firm": "Marshall Wace",
@@ -17415,7 +17414,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-03T10:24"
+   "read": "2026-12-03T10:29"
   },
   {
    "firm": "WorldQuant",
@@ -17984,7 +17983,7 @@
    "family": [
     "tech"
    ],
-   "year": null,
+   "year": "penultimate",
    "reason": "intern + engineer",
    "uk": true,
    "uk_stated": true,
@@ -20552,7 +20551,7 @@
    "family": [
     "quant"
    ],
-   "year": null,
+   "year": "penultimate",
    "reason": "intern + trading",
    "uk": false,
    "uk_stated": false,
