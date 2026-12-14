@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:15:07.625873+00:00",
+ "generated_at": "2026-12-14T07:20:07.303620+00:00",
  "counts": {
   "items": 807,
   "strong": 807,
@@ -17,9 +17,9 @@
   "postings_tracked": 90826
  },
  "detection": {
-  "mean_latency_s": 45449.3,
-  "median_latency_s": 613.9,
-  "sampled": 815,
+  "mean_latency_s": 45504.1,
+  "median_latency_s": 613.7,
+  "sampled": 814,
   "by_tier": {
    "A": {
     "mean_latency_s": 186030.2,
@@ -28,10 +28,10 @@
     "sampled": 93
    },
    "B": {
-    "mean_latency_s": 27981.4,
-    "median_latency_s": 660.0,
+    "mean_latency_s": 28023.9,
+    "median_latency_s": 659.9,
     "under_60s": 21,
-    "sampled": 640
+    "sampled": 639
    },
    "C": {
     "mean_latency_s": 22344.4,
@@ -1126,6 +1126,16 @@
    "reason": "source is error"
   },
   {
+   "key": "workday:ig/wd103/EXT_IG",
+   "firm": "IG Group",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 54,
+   "n_match": 2,
+   "n_off_desk": 0,
+   "reason": "source is error"
+  },
+  {
    "key": "jsonboard:teamtailor/proxima",
    "firm": "Proxima",
    "tier": "B",
@@ -1379,11 +1389,11 @@
    "key": "workday:cmcmarkets/wd3/CMC_Markets_Careers",
    "firm": "CMC Markets",
    "tier": "C",
-   "kind": "off-desk-only",
+   "kind": "error",
    "n_total": 37,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "37 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
+   "reason": "source is error"
   },
   {
    "key": "workday:rsmuk/wd103/RSM",
@@ -3375,7 +3385,7 @@
    "kind": "manual",
    "stage": null,
    "why": "InterGen's careers page (intergen.com/about-us/careers/): the 'Open positions' block, for the Graduate Shift Trader role (Edinburgh trading desk), which it has advertised in past graduate seasons.",
-   "last_checked_by_bell": "2026-12-14T06:59:18.349126+00:00",
+   "last_checked_by_bell": "2026-12-14T07:15:24.122365+00:00",
    "last_change_detected": "2026-12-02T23:44:28.607144+00:00",
    "categories": [
     "commodities"
@@ -3603,7 +3613,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Matchbook (betting exchange, London): matchbook.com/careers is a script-built page with no roles in its HTML; check it by hand for trading or quant roles.",
-   "last_checked_by_bell": "2026-12-14T06:58:59.837854+00:00",
+   "last_checked_by_bell": "2026-12-14T07:15:09.134039+00:00",
    "last_change_detected": "2026-12-02T23:43:46.598938+00:00",
    "categories": [
     "betting"
@@ -3856,7 +3866,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Oddschecker / FairPlay Sports Media (London): fairplaysportsmedia.com/careers lists open roles synced from LinkedIn; check it by hand for data-science or odds roles.",
-   "last_checked_by_bell": "2026-12-14T06:58:59.839409+00:00",
+   "last_checked_by_bell": "2026-12-14T07:15:09.139376+00:00",
    "last_change_detected": "2026-12-02T23:43:46.611236+00:00",
    "categories": [
     "betting"
@@ -4217,7 +4227,7 @@
    "kind": "manual",
    "stage": null,
    "why": "ScottishPower's graduate programme search (scottishpower.com/pages/graduate_programme_search.aspx): its 2027 graduate roles (Business/Economics, Risk Management, Data Analytics among them; Glasgow, Cambuslang, Edinburgh Park) close 3 January 2027; look for Energy Management (trading) placements.",
-   "last_checked_by_bell": "2026-12-14T06:59:18.351039+00:00",
+   "last_checked_by_bell": "2026-12-14T07:15:24.124100+00:00",
    "last_change_detected": "2026-12-02T23:44:28.612935+00:00",
    "categories": [
     "commodities"
@@ -4241,7 +4251,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Sembcorp Energy UK's graduate page (sembcorp.com/uk/careers/apply-for-opportunities/graduate-opportunities/): look for the Graduate Energy Trader role (shift trading desk, Wilton International, Teesside), usually advertised in the autumn-spring graduate season.",
-   "last_checked_by_bell": "2026-12-14T06:59:18.347455+00:00",
+   "last_checked_by_bell": "2026-12-14T07:15:24.117695+00:00",
    "last_change_detected": "2026-12-02T23:44:28.601565+00:00",
    "categories": [
     "commodities"
@@ -4482,7 +4492,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Tradition's 'Launching your career' page: no job list; graduates and trainee brokers apply by emailing a CV to LDNTrading@tradition.com (London).",
-   "last_checked_by_bell": "2026-12-14T06:58:58.511224+00:00",
+   "last_checked_by_bell": "2026-12-14T07:15:07.822239+00:00",
    "last_change_detected": "2026-12-02T23:43:44.589286+00:00",
    "categories": [
     "market_infra"
@@ -10589,7 +10599,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-14T07:15"
+   "read": "2026-12-14T07:20"
   },
   {
    "firm": "Bridgewater",
@@ -11607,7 +11617,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-14T07:15"
+   "read": "2026-12-14T07:20"
   },
   {
    "firm": "DRW",
@@ -12451,7 +12461,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-14T07:14"
+   "read": "2026-12-14T07:19"
   },
   {
    "firm": "Glencore UK",
@@ -13430,7 +13440,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-14T07:14"
+   "read": "2026-12-14T07:19"
   },
   {
    "firm": "Jump Crypto",
@@ -13446,14 +13456,14 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-14T07:14"
+   "read": "2026-12-14T07:19"
   },
   {
    "firm": "Jump Trading",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-14T07:14"
+   "read": "2026-12-14T07:19"
   },
   {
    "firm": "Jump Trading",
@@ -14145,7 +14155,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-14T07:14"
+   "read": "2026-12-14T07:19"
   },
   {
    "firm": "Marshall Wace",
@@ -17332,7 +17342,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-14T07:14"
+   "read": "2026-12-14T07:19"
   },
   {
    "firm": "WorldQuant",
@@ -18125,7 +18135,7 @@
    "family": [
     "tech"
    ],
-   "year": null,
+   "year": "penultimate",
    "reason": "intern + engineer",
    "uk": true,
    "uk_stated": true,
