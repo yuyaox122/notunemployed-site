@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:20:06.861751+00:00",
+ "generated_at": "2026-12-19T06:35:06.419167+00:00",
  "counts": {
   "items": 765,
   "strong": 765,
@@ -14,7 +14,7 @@
   "firms": 893,
   "firms_blind": 216,
   "sources": 1004,
-  "postings_tracked": 96179
+  "postings_tracked": 96180
  },
  "detection": {
   "mean_latency_s": 58252.8,
@@ -482,16 +482,6 @@
    "reason": "1026 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
-   "key": "workday:bpinternational/wd3/bpCareers",
-   "firm": "BP",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 947,
-   "n_match": 18,
-   "n_off_desk": 13,
-   "reason": "source is error"
-  },
-  {
    "key": "greenhouse:sumup",
    "firm": "SumUp",
    "tier": "B",
@@ -629,16 +619,6 @@
    "n_total": 228,
    "n_match": 5,
    "n_off_desk": 7,
-   "reason": "source is error"
-  },
-  {
-   "key": "workday:allstate/wd5/allstate_careers",
-   "firm": "Allstate Northern Ireland",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 221,
-   "n_match": 3,
-   "n_off_desk": 12,
    "reason": "source is error"
   },
   {
@@ -872,16 +852,6 @@
    "reason": "101 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
-   "key": "workday:bmo/wd3/Campus",
-   "firm": "BMO Capital Markets",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 101,
-   "n_match": 41,
-   "n_off_desk": 36,
-   "reason": "source is error"
-  },
-  {
    "key": "workday:cboe/wd1/External_Career_CBOE",
    "firm": "Cboe Global Markets",
    "tier": "C",
@@ -935,11 +905,11 @@
    "key": "workday:abrdn/wd3/abrdn",
    "firm": "abrdn",
    "tier": "C",
-   "kind": "error",
+   "kind": "no-early-careers",
    "n_total": 91,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is error"
+   "reason": "91 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
    "key": "workday:nb/wd1/NBCareers",
@@ -1225,11 +1195,11 @@
    "key": "jsonboard:jibe/careers.ice.com",
    "firm": "ICE",
    "tier": "B",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 57,
    "n_match": 20,
    "n_off_desk": 30,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "jsonboard:teamtailor/proxima",
@@ -1369,16 +1339,6 @@
    "n_total": 47,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "source is error"
-  },
-  {
-   "key": "workday:alantra/wd3/Alantra",
-   "firm": "Alantra",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 45,
-   "n_match": 10,
-   "n_off_desk": 2,
    "reason": "source is error"
   },
   {
@@ -2400,7 +2360,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Adam Smith Institute's summer internships: the page gains an Apply here form link when they open, about January (closed 1 March 2026).",
-   "last_checked_by_bell": "2026-12-19T06:02:33.804555+00:00",
+   "last_checked_by_bell": "2026-12-19T06:34:05.587552+00:00",
    "last_change_detected": "2026-10-19T17:15:04.292970+00:00",
    "categories": [
     "corporate"
@@ -2508,7 +2468,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Amazon's UK Spring Technology Insights: open its university programmes page and look.",
-   "last_checked_by_bell": "2026-12-19T06:02:36.937007+00:00",
+   "last_checked_by_bell": "2026-12-19T06:34:15.445272+00:00",
    "last_change_detected": "2026-10-19T17:15:23.953610+00:00",
    "categories": [
     "tech"
@@ -2533,7 +2493,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "APR's Actuarial Insight Programme opens 19 Oct 2026 and closes 16 Nov 2026, on a form on aprllp.com.",
-   "last_checked_by_bell": "2026-12-19T06:02:39.995684+00:00",
+   "last_checked_by_bell": "2026-12-19T06:34:17.406260+00:00",
    "last_change_detected": "2026-10-17T14:30:24.172386+00:00",
    "categories": [
     "insurance"
@@ -2557,7 +2517,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its insight day (last cycle 8 March) is expected on its apptrkr campaign, which bell reads since 2026-10-15 but has not yet seen it on: open it and look.",
-   "last_checked_by_bell": "2026-12-19T06:02:39.997545+00:00",
+   "last_checked_by_bell": "2026-12-19T06:34:17.408095+00:00",
    "last_change_detected": "2026-10-14T09:45:09.192530+00:00",
    "categories": [
     "advisory"
@@ -2677,7 +2637,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "Applications through the firm's own form; no vacancy list.",
-   "last_checked_by_bell": "2026-12-19T06:02:57.858880+00:00",
+   "last_checked_by_bell": "2026-12-19T06:34:33.218265+00:00",
    "last_change_detected": "2026-11-08T00:00:45.369478+00:00",
    "categories": [
     "crypto_mm",
@@ -9590,7 +9550,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T05:04"
+   "read": "2026-12-19T06:34"
   },
   {
    "firm": "Allstate Northern Ireland",
@@ -9689,7 +9649,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T06:02"
+   "read": "2026-12-19T06:34"
   },
   {
    "firm": "Amazon",
@@ -9734,7 +9694,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T06:02"
+   "read": "2026-12-19T06:34"
   },
   {
    "firm": "American Express",
@@ -10331,7 +10291,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T06:02"
+   "read": "2026-12-19T06:34"
   },
   {
    "firm": "Barclays",
@@ -10441,7 +10401,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T06:03"
+   "read": "2026-12-19T06:34"
   },
   {
    "firm": "BCG",
@@ -10794,7 +10754,7 @@
    "cycle": 2027,
    "state": "closed",
    "first": "2026-09-20T22:28",
-   "last": "2026-12-18T17:05",
+   "last": "2026-12-19T06:34",
    "witnessed": false
   },
   {
@@ -10831,7 +10791,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T06:20"
+   "read": "2026-12-19T06:33"
   },
   {
    "firm": "Bridgewater",
@@ -12654,7 +12614,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T06:17"
+   "read": "2026-12-19T06:33"
   },
   {
    "firm": "Glencore UK",
@@ -13616,7 +13576,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T06:17"
+   "read": "2026-12-19T06:33"
   },
   {
    "firm": "Jump Crypto",
@@ -13632,14 +13592,14 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T06:17"
+   "read": "2026-12-19T06:33"
   },
   {
    "firm": "Jump Trading",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T06:17"
+   "read": "2026-12-19T06:33"
   },
   {
    "firm": "Jump Trading",
@@ -14306,7 +14266,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T06:17"
+   "read": "2026-12-19T06:33"
   },
   {
    "firm": "Marshall Wace",
@@ -17473,7 +17433,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-19T06:17"
+   "read": "2026-12-19T06:33"
   },
   {
    "firm": "WorldQuant",
