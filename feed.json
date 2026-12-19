@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:00:07.565610+00:00",
+ "generated_at": "2026-12-19T00:05:06.271858+00:00",
  "counts": {
   "items": 765,
   "strong": 765,
@@ -17,9 +17,9 @@
   "postings_tracked": 96133
  },
  "detection": {
-  "mean_latency_s": 58046.6,
-  "median_latency_s": 774.8,
-  "sampled": 795,
+  "mean_latency_s": 58114.5,
+  "median_latency_s": 773.2,
+  "sampled": 794,
   "by_tier": {
    "A": {
     "mean_latency_s": 1377.3,
@@ -28,10 +28,10 @@
     "sampled": 68
    },
    "B": {
-    "mean_latency_s": 71115.4,
-    "median_latency_s": 849.3,
+    "mean_latency_s": 71220.9,
+    "median_latency_s": 848.2,
     "under_60s": 13,
-    "sampled": 635
+    "sampled": 634
    },
    "C": {
     "mean_latency_s": 9729.8,
@@ -482,6 +482,16 @@
    "reason": "1024 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
+   "key": "workday:bpinternational/wd3/bpCareers",
+   "firm": "BP",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 947,
+   "n_match": 18,
+   "n_off_desk": 13,
+   "reason": "source is error"
+  },
+  {
    "key": "workday:bbva/wd3/BBVA",
    "firm": "BBVA",
    "tier": "C",
@@ -702,6 +712,16 @@
    "reason": "158 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
+   "key": "workday:abglobal/wd1/alliancebernsteincareers",
+   "firm": "AllianceBernstein",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 156,
+   "n_match": 1,
+   "n_off_desk": 0,
+   "reason": "source is error"
+  },
+  {
    "key": "workday:greystar/wd1/International_Career_Site",
    "firm": "Greystar",
    "tier": "C",
@@ -832,16 +852,6 @@
    "reason": "101 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
-   "key": "workday:bmo/wd3/Campus",
-   "firm": "BMO Capital Markets",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 101,
-   "n_match": 41,
-   "n_off_desk": 36,
-   "reason": "source is error"
-  },
-  {
    "key": "sitemap:https://careers.munichre.com/en/sitemap.xml",
    "firm": "Munich Re",
    "tier": "B",
@@ -885,11 +895,11 @@
    "key": "workday:abrdn/wd3/abrdn",
    "firm": "abrdn",
    "tier": "C",
-   "kind": "error",
+   "kind": "no-early-careers",
    "n_total": 91,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is error"
+   "reason": "91 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
    "key": "workday:paypal/wd1/jobs",
@@ -1022,16 +1032,6 @@
    "reason": "68 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
-   "key": "workday:barings/wd1/Barings",
-   "firm": "Barings",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 67,
-   "n_match": 3,
-   "n_off_desk": 3,
-   "reason": "source is error"
-  },
-  {
    "key": "lever:zopa",
    "firm": "Zopa",
    "tier": "B",
@@ -1125,11 +1125,11 @@
    "key": "jsonboard:jibe/careers.ice.com",
    "firm": "ICE",
    "tier": "B",
-   "kind": "blocked",
+   "kind": "error",
    "n_total": 57,
    "n_match": 20,
    "n_off_desk": 30,
-   "reason": "source is blocked"
+   "reason": "source is error"
   },
   {
    "key": "linklist:https://barakmarketmaking.com/careers/",
@@ -2200,7 +2200,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Adam Smith Institute's summer internships: the page gains an Apply here form link when they open, about January (closed 1 March 2026).",
-   "last_checked_by_bell": "2026-12-18T23:30:03.574561+00:00",
+   "last_checked_by_bell": "2026-12-19T00:04:05.958874+00:00",
    "last_change_detected": "2026-10-19T17:15:04.292970+00:00",
    "categories": [
     "corporate"
@@ -2308,7 +2308,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Amazon's UK Spring Technology Insights: open its university programmes page and look.",
-   "last_checked_by_bell": "2026-12-18T23:30:14.856574+00:00",
+   "last_checked_by_bell": "2026-12-19T00:04:17.011558+00:00",
    "last_change_detected": "2026-10-19T17:15:23.953610+00:00",
    "categories": [
     "tech"
@@ -2333,7 +2333,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "APR's Actuarial Insight Programme opens 19 Oct 2026 and closes 16 Nov 2026, on a form on aprllp.com.",
-   "last_checked_by_bell": "2026-12-18T23:30:24.288721+00:00",
+   "last_checked_by_bell": "2026-12-19T00:04:18.368781+00:00",
    "last_change_detected": "2026-10-17T14:30:24.172386+00:00",
    "categories": [
     "insurance"
@@ -2357,7 +2357,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its insight day (last cycle 8 March) is expected on its apptrkr campaign, which bell reads since 2026-10-15 but has not yet seen it on: open it and look.",
-   "last_checked_by_bell": "2026-12-18T23:30:24.292508+00:00",
+   "last_checked_by_bell": "2026-12-19T00:04:18.370353+00:00",
    "last_change_detected": "2026-10-14T09:45:09.192530+00:00",
    "categories": [
     "advisory"
@@ -2477,7 +2477,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "Applications through the firm's own form; no vacancy list.",
-   "last_checked_by_bell": "2026-12-18T23:30:42.210045+00:00",
+   "last_checked_by_bell": "2026-12-19T00:04:37.979108+00:00",
    "last_change_detected": "2026-11-08T00:00:45.369478+00:00",
    "categories": [
     "crypto_mm",
@@ -9390,7 +9390,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:30"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "Allstate Northern Ireland",
@@ -9489,7 +9489,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:30"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "Amazon",
@@ -9534,7 +9534,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:30"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "American Express",
@@ -10136,7 +10136,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:30"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "Barclays",
@@ -10202,7 +10202,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:03"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "Barings",
@@ -10246,7 +10246,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:30"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "BCG",
@@ -10635,7 +10635,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:59"
+   "read": "2026-12-19T00:05"
   },
   {
    "firm": "Bridgewater",
@@ -12453,7 +12453,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:59"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "Glencore UK",
@@ -13410,7 +13410,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:59"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "Jump Crypto",
@@ -13426,14 +13426,14 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:59"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "Jump Trading",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:59"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "Jump Trading",
@@ -14100,7 +14100,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:59"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "Marshall Wace",
@@ -17267,7 +17267,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-18T23:59"
+   "read": "2026-12-19T00:04"
   },
   {
    "firm": "WorldQuant",
@@ -38308,7 +38308,7 @@
   },
   {
    "firm": "Amazon",
-   "title": "Spring week / insight programme window is closing \u2014 about 44 days of the window left. No automated access; check by hand.",
+   "title": "Spring week / insight programme window is closing \u2014 about 43 days of the window left. No automated access; check by hand.",
    "url": "https://www.amazon.jobs/content/en-gb/career-programs/university",
    "location": "",
    "place": "",
@@ -38743,7 +38743,7 @@
   },
   {
    "firm": "APR Actuarial Solutions",
-   "title": "Spring week / insight programme window is closing \u2014 about 44 days of the window left. No automated access; check by hand.",
+   "title": "Spring week / insight programme window is closing \u2014 about 43 days of the window left. No automated access; check by hand.",
    "url": "https://aprllp.com/actuarial-insight-programme/",
    "location": "",
    "place": "",
@@ -39237,7 +39237,7 @@
   },
   {
    "firm": "Ardea Partners",
-   "title": "Spring week / insight programme window is closing \u2014 about 44 days of the window left. No automated access; check by hand.",
+   "title": "Spring week / insight programme window is closing \u2014 about 43 days of the window left. No automated access; check by hand.",
    "url": "https://www.ardeapartners.com/",
    "location": "",
    "place": "",
