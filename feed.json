@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:00:08.512612+00:00",
+ "generated_at": "2026-12-21T20:05:07.020447+00:00",
  "counts": {
   "items": 753,
   "strong": 753,
@@ -14,7 +14,7 @@
   "firms": 893,
   "firms_blind": 216,
   "sources": 1004,
-  "postings_tracked": 97150
+  "postings_tracked": 97151
  },
  "detection": {
   "mean_latency_s": 66844.5,
@@ -648,16 +648,6 @@
    "reason": "138 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
-   "key": "workday:archgroup/wd1/Careers",
-   "firm": "Arch Insurance International",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 137,
-   "n_match": 5,
-   "n_off_desk": 18,
-   "reason": "source is error"
-  },
-  {
    "key": "workday:awepeople/wd3/External_Careers",
    "firm": "AWE",
    "tier": "C",
@@ -818,6 +808,16 @@
    "reason": "source is error"
   },
   {
+   "key": "workday:gartner/wd5/EXT",
+   "firm": "Gartner",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 82,
+   "n_match": 1,
+   "n_off_desk": 7,
+   "reason": "source is error"
+  },
+  {
    "key": "workday:woodmac/wd3/woodmaccareers",
    "firm": "Wood Mackenzie",
    "tier": "C",
@@ -831,11 +831,11 @@
    "key": "workday:polypipe/wd103/Careers",
    "firm": "Genuit Group",
    "tier": "C",
-   "kind": "off-desk-only",
+   "kind": "error",
    "n_total": 81,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "81 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
+   "reason": "source is error"
   },
   {
    "key": "workday:carlyle/wd1/Carlyle",
@@ -1138,6 +1138,16 @@
    "reason": "source is error"
   },
   {
+   "key": "workday:everestre/wd5/careers",
+   "firm": "Everest",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 45,
+   "n_match": 2,
+   "n_off_desk": 4,
+   "reason": "source is error"
+  },
+  {
    "key": "greenhouse:adaptivefinancialconsulting",
    "firm": "Adaptive Financial Consulting",
    "tier": "B",
@@ -1356,6 +1366,16 @@
    "n_match": 0,
    "n_off_desk": 16,
    "reason": "32 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
+  },
+  {
+   "key": "workday:conocophillips/wd1/External",
+   "firm": "ConocoPhillips",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 31,
+   "n_match": 2,
+   "n_off_desk": 1,
+   "reason": "source is error"
   },
   {
    "key": "workday:td/wd3/TD_Bank_Careers",
@@ -1995,7 +2015,7 @@
    "kind": "manual",
    "stage": null,
    "why": "323 Trading's careers page (323trading.nl/careers.html): roles are headings with an email Apply link; look for Junior Optiehandelaar / junior trader or intern roles (Amsterdam).",
-   "last_checked_by_bell": "2026-12-21T19:29:44.103259+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:27.632726+00:00",
    "last_change_detected": "2026-12-02T23:09:22.616527+00:00",
    "categories": [
     "prop"
@@ -2007,7 +2027,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Aarhus Energy's job-opportunities page: on 2026-12-02 it said 'we currently have no open positions' and listed three unsolicited profiles (Senior Intraday Trader, Intraday Trader, Quantitative Researcher/Trader), applied for by email to job@aarhus-energy.com; look for an advertised role.",
-   "last_checked_by_bell": "2026-12-21T19:29:42.174048+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:21.314964+00:00",
    "last_change_detected": "2026-12-02T23:09:19.808258+00:00",
    "categories": [
     "commodities",
@@ -2020,7 +2040,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Aarhus Trading's careers page (aarhustrading.dk/careers): the Opportunities counter read 00 roles on 2026-12-02; check for any role (Aarhus).",
-   "last_checked_by_bell": "2026-12-21T19:29:44.104729+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:27.634169+00:00",
    "last_change_detected": "2026-12-02T23:09:22.622233+00:00",
    "categories": [
     "commodities"
@@ -2032,7 +2052,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Accent Groupe's careers page (accentgroupe.com/careers): the openings counter read 0 on 2026-12-02; check for trading or IT roles (Amsterdam, Utrecht, Larnaca).",
-   "last_checked_by_bell": "2026-12-21T19:29:44.467242+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:28.181160+00:00",
    "last_change_detected": "2026-12-02T23:09:23.471144+00:00",
    "categories": [
     "prop"
@@ -2068,7 +2088,7 @@
    "kind": "manual",
    "stage": null,
    "why": "ADNOC Global Trading: its working-with-us page on adnoc.ae and ADNOC's jobs.adnoc.ae (search trading); its own board agtcareers.adnoc.ae was deactivated on 2026-12-02.",
-   "last_checked_by_bell": "2026-12-21T19:29:44.468883+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:28.182916+00:00",
    "last_change_detected": "2026-12-02T23:09:23.477105+00:00",
    "categories": [
     "commodities"
@@ -2092,7 +2112,7 @@
    "kind": "manual",
    "stage": null,
    "why": "AE Capital's careers page (aecapital.com.au/careers/, Melbourne): look under the Careers menu for openings, graduate quant developer roles especially. robots.txt refuses bots.",
-   "last_checked_by_bell": "2026-12-21T19:29:44.470544+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:28.184503+00:00",
    "last_change_detected": "2026-12-02T23:09:23.482787+00:00",
    "categories": [
     "quant_fund"
@@ -2104,7 +2124,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open AKO Capital's careers page: it states 'We will post details of any future opportunities at the firm here'; no internship or graduate programme has been seen there or elsewhere.",
-   "last_checked_by_bell": "2026-12-21T19:29:09.507290+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:48.777114+00:00",
    "last_change_detected": "2026-10-19T18:27:08.966979+00:00",
    "categories": [
     "hedge_fund"
@@ -2128,7 +2148,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Allianz's careers search for United Kingdom roles and look for the UK Summer Intern (last opened 22 Dec 2025).",
-   "last_checked_by_bell": "2026-12-21T19:28:11.668825+00:00",
+   "last_checked_by_bell": "2026-12-21T20:00:49.080075+00:00",
    "last_change_detected": "2026-10-19T17:27:58.331500+00:00",
    "categories": [
     "insurance"
@@ -2176,7 +2196,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open ampalgo.com, 'Open positions': on 2026-12-02 one role, Algorithmic Power Trader (Prague, market making on US and Canadian power markets), applied for by email to career@ampalgo.com; look for a new position.",
-   "last_checked_by_bell": "2026-12-21T19:29:42.175765+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:21.316458+00:00",
    "last_change_detected": "2026-12-02T23:09:19.813896+00:00",
    "categories": [
     "commodities",
@@ -2237,7 +2257,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Arfima's careers page (arfima.com/careers/, Madrid): roles are listed inline with dates; look for a new date or junior quant/trader roles.",
-   "last_checked_by_bell": "2026-12-21T19:29:52.069592+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:35.867579+00:00",
    "last_change_detected": "2026-12-02T23:09:27.531439+00:00",
    "categories": [
     "prop"
@@ -2249,7 +2269,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Audit Scotland's MHR iTrent vacancy search for the Summer Internship in Audit (last cycle's opened 9 Mar 2026).",
-   "last_checked_by_bell": "2026-12-21T19:29:07.498518+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:46.676246+00:00",
    "last_change_detected": "2026-10-19T17:30:25.123167+00:00",
    "categories": [
     "professional_services"
@@ -2285,7 +2305,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Aventum's early-careers page for the July 2027 internship (last cycle's Underwriting Assistant Intern opened 29 Mar 2026).",
-   "last_checked_by_bell": "2026-12-21T19:29:07.496844+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:46.674416+00:00",
    "last_change_detected": "2026-10-19T17:30:25.116486+00:00",
    "categories": [
     "insurance"
@@ -2297,7 +2317,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open axxela.in, 'Join Our Team': it posts no roles, only a CV form and recruitment@axxela.in for fresh graduates and experienced hires (Kolkata, Mumbai, Gurugram, Bengaluru).",
-   "last_checked_by_bell": "2026-12-21T19:29:42.177325+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:21.318087+00:00",
    "last_change_detected": "2026-12-02T23:09:19.819706+00:00",
    "categories": [
     "prop"
@@ -2309,7 +2329,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Azets UK's current opportunities for the Corporate Finance Summer Intern (last cycle's opened 1 Oct 2025).",
-   "last_checked_by_bell": "2026-12-21T19:29:08.903182+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:48.187741+00:00",
    "last_change_detected": "2026-10-19T17:30:25.129358+00:00",
    "categories": [
     "professional_services"
@@ -2358,7 +2378,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open bonditech.com.cn (Chinese) and its \u6c42\u8d24\u7eb3\u58eb (jobs) page, which redirects to its MokaHR board app.mokahr.com/social-recruitment/bonditech/143552 (experienced hires); the home page features a few roles (\u671f\u6743\u4ea4\u6613\u5458 options trader, C# GUI developer).",
-   "last_checked_by_bell": "2026-12-21T19:29:53.160880+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:37.035988+00:00",
    "last_change_detected": "2026-12-02T23:09:32.579224+00:00",
    "categories": [
     "prop"
@@ -2370,7 +2390,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open borel-capital.com/careers: one programme, 'Portfolio Manager' internship or full-time, six months from September 2027 (final-year internship or full-time with a six-month trial), EU right to work required; applications by the page's form.",
-   "last_checked_by_bell": "2026-12-21T19:29:53.162506+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:37.037607+00:00",
    "last_change_detected": "2026-12-02T23:09:32.584978+00:00",
    "categories": [
     "prop"
@@ -2382,7 +2402,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Its Trainee Broker Programme (entry-level, open to non-graduates; final round at the London office) says the next application round opens in 2027.",
-   "last_checked_by_bell": "2026-12-21T19:29:19.564181+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:59.549198+00:00",
    "last_change_detected": "2026-11-10T23:41:51.909958+00:00",
    "categories": [
     "commodities"
@@ -2430,7 +2450,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Campbell's ADP Workforce Now board (linked from campbell.com/careers): 1 role on 2026-12-02, Researcher (Options), Baltimore, posted 2 Sep; its WORKER CATEGORY facet lists Intern, so a summer intern posting would appear there.",
-   "last_checked_by_bell": "2026-12-21T19:29:53.689771+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:37.383581+00:00",
    "last_change_detected": "2026-12-02T23:09:33.262789+00:00",
    "categories": [
     "quant_fund"
@@ -2490,7 +2510,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Centre for Cities' Economic Research Internship is posted as a page under its careers section; open it about January.",
-   "last_checked_by_bell": "2026-12-21T19:28:23.586099+00:00",
+   "last_checked_by_bell": "2026-12-21T20:01:02.980519+00:00",
    "last_change_detected": "2026-10-19T17:28:39.786247+00:00",
    "categories": [
     "corporate"
@@ -2502,7 +2522,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open its Moka campus portal (\u6821\u56ed\u62db\u8058): 8 roles on 2026-12-02, all \u5e94\u5c4a (new grad) and/or \u5b9e\u4e60 (intern), in Shanghai, Shenzhen and Beijing; titles are Chinese with English in brackets (\u91cf\u5316\u7814\u7a76\u5458 Quantitative Researcher, \u91cf\u5316\u4ea4\u6613\u5458 Quantitative Execution Trader).",
-   "last_checked_by_bell": "2026-12-21T19:29:44.101781+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:27.631218+00:00",
    "last_change_detected": "2026-12-02T23:09:22.611034+00:00",
    "categories": [
     "quant_fund"
@@ -2526,7 +2546,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open charlesworthresearch.com/careers: roles are listed in the page text (title, team, place) with 'View full role' buttons, no links.",
-   "last_checked_by_bell": "2026-12-21T19:29:55.103257+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:38.548330+00:00",
    "last_change_detected": "2026-12-02T23:09:47.757686+00:00",
    "categories": [
     "prop"
@@ -2610,7 +2630,7 @@
    "kind": "manual",
    "stage": null,
    "why": "consolidatedtrading.com (Chicago options market maker) has no job board: its only careers link ('Current Opportunities') goes to the firm's LinkedIn jobs page.",
-   "last_checked_by_bell": "2026-12-21T19:29:59.133850+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:38.974690+00:00",
    "last_change_detected": "2026-12-02T23:09:48.122706+00:00",
    "categories": [
     "prop"
@@ -2622,7 +2642,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open contek.io and scroll to 'Current opportunities' (#career): each role is a card (title, Full-time/Internship, Onsite) with a Details link to /career/<id>; the detail page states the place (Shenzhen, Shanghai).",
-   "last_checked_by_bell": "2026-12-21T19:29:37.621677+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:16.518608+00:00",
    "last_change_detected": "2026-12-02T23:09:07.770471+00:00",
    "categories": [
     "prop",
@@ -2659,7 +2679,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open cppinvestments.com/careers (campus candidates): internships (summer, fall and winter terms, some 12-month) and new-grad roles; e.g.",
-   "last_checked_by_bell": "2026-12-21T19:29:59.719906+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:39.514794+00:00",
    "last_change_detected": "2026-12-02T23:09:49.370561+00:00",
    "categories": [
     "asset_manager"
@@ -2671,7 +2691,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open crossoptions.net/join-us ('Join Cross'): open positions are written out in the page text under 'Open positions', with no job links; on 2026-12-02 one role, Junior Compliance & Risk Analyst (Amsterdam).",
-   "last_checked_by_bell": "2026-12-21T19:29:59.825843+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:39.618799+00:00",
    "last_change_detected": "2026-12-02T23:09:49.483187+00:00",
    "categories": [
     "prop"
@@ -2719,7 +2739,7 @@
    "kind": "manual",
    "stage": null,
    "why": "DC Energy (Vienna, Virginia) posts no roles on its site: students apply through their school's recruiting portal, or by email to recruiting@dc-energy.com with resume, cover letter and transcript.",
-   "last_checked_by_bell": "2026-12-21T19:29:42.178819+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:21.319698+00:00",
    "last_change_detected": "2026-12-02T23:09:19.825297+00:00",
    "categories": [
     "commodities",
@@ -2744,7 +2764,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open deepbluecap.com/vacancies/: on 2026-12-02 it read 'There are currently no vacancies available'.",
-   "last_checked_by_bell": "2026-12-21T19:30:29.626838+00:00",
+   "last_checked_by_bell": "2026-12-21T20:05:01.637764+00:00",
    "last_change_detected": "2026-12-02T23:10:18.712446+00:00",
    "categories": [
     "prop"
@@ -2792,7 +2812,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open DTL's careers page (dytechlab.com/careers, script-built) or its online application form (dytechlab.com/dtlweb/careers/): the open roles and their type (Internship / New Grad / Experienced) and offices (Singapore, Beijing, Shanghai, Kuala Lumpur, Hanoi, Ho Chi Minh City, remote) are listed there.",
-   "last_checked_by_bell": "2026-12-21T19:29:26.898872+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:05.284935+00:00",
    "last_change_detected": "2026-12-02T23:08:55.066043+00:00",
    "categories": [
     "quant_fund"
@@ -2816,7 +2836,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open ebullientsecurities.com/careers (also eblsec.com).",
-   "last_checked_by_bell": "2026-12-21T19:30:31.515573+00:00",
+   "last_checked_by_bell": "2026-12-21T20:05:04.483941+00:00",
    "last_change_detected": "2026-12-02T23:10:24.761793+00:00",
    "categories": [
     "prop"
@@ -2828,7 +2848,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Emera's careers site filtered to Emera Energy (careers.emera.com/emeraenergy): its roles are in Halifax and New Brunswick, Canada; student co-op and internship roles are tagged 'Student & Graduate Opportunities'. 2 roles on 2026-12-02 (Fuel Handler, Paralegal), none in trading.",
-   "last_checked_by_bell": "2026-12-21T19:30:31.812280+00:00",
+   "last_checked_by_bell": "2026-12-21T20:05:04.851198+00:00",
    "last_change_detected": "2026-12-02T23:10:25.317909+00:00",
    "categories": [
     "commodities"
@@ -2840,7 +2860,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open enigmaquant.com and read its Careers section: it lists no roles and asks quants, engineers and traders to apply by email.",
-   "last_checked_by_bell": "2026-12-21T19:30:31.937553+00:00",
+   "last_checked_by_bell": "2026-12-21T20:05:04.954975+00:00",
    "last_change_detected": "2026-12-02T23:10:25.465373+00:00",
    "categories": [
     "prop"
@@ -2864,7 +2884,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open esteeadvisors.com/careers and read 'Open roles': each card is a standing role (Quantitative Trader, C++ Developer, Frontend Developer, QA on 2026-12-02) whose Apply Now is an email to careers@esteeadvisors.com.",
-   "last_checked_by_bell": "2026-12-21T19:30:32.462912+00:00",
+   "last_checked_by_bell": "2026-12-21T20:05:05.501641+00:00",
    "last_change_detected": "2026-12-02T23:10:26.048571+00:00",
    "categories": [
     "prop"
@@ -2876,7 +2896,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open ethflow.io/careers: roles render by script (each at /careers/<slug>).",
-   "last_checked_by_bell": "2026-12-21T19:29:42.172425+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:21.313102+00:00",
    "last_change_detected": "2026-12-02T23:09:19.802416+00:00",
    "categories": [
     "crypto_mm",
@@ -2901,7 +2921,7 @@
    "kind": "manual",
    "stage": null,
    "why": "ETS Asset Management Factory (Madrid) has no careers page: check etsfactory.com for one, or its team page (etsfactory.com/team) for a hiring note.",
-   "last_checked_by_bell": "2026-12-21T19:30:32.464508+00:00",
+   "last_checked_by_bell": "2026-12-21T20:05:05.503269+00:00",
    "last_change_detected": "2026-12-02T23:10:26.054178+00:00",
    "categories": [
     "quant_fund"
@@ -2913,7 +2933,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open euclidean.com/careers: it lists no roles and takes CVs by email (careers@euclidean.com).",
-   "last_checked_by_bell": "2026-12-21T19:30:32.466052+00:00",
+   "last_checked_by_bell": "2026-12-21T20:05:05.504868+00:00",
    "last_change_detected": "2026-12-02T23:10:26.059804+00:00",
    "categories": [
     "quant_fund"
@@ -2925,7 +2945,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open exponentialtrading.com.au/careers (and its /careers/trading and /careers/dev pages): they describe standing trader/researcher and .NET developer roles and take CVs by email (careers@exponentialtrading.com.au).",
-   "last_checked_by_bell": "2026-12-21T19:30:32.467551+00:00",
+   "last_checked_by_bell": "2026-12-21T20:05:05.506432+00:00",
    "last_change_detected": "2026-12-02T23:10:26.065448+00:00",
    "categories": [
     "prop"
@@ -2937,7 +2957,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open its PeopleSoft job search and filter Job Function to Interns: its 2027 US summer internships (Pittsburgh, Boston MDT quant, New York, Cleveland) were posted from 3 September to 17 November 2026.",
-   "last_checked_by_bell": "2026-12-21T19:29:44.096419+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:27.626921+00:00",
    "last_change_detected": "2026-12-02T23:09:22.593654+00:00",
    "categories": [
     "asset_manager"
@@ -2949,7 +2969,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open fenix-one.com/careers: it lists standing roles as text (Software Engineer, Trader, Operations Specialist on 2026-12-02) and takes applications at recruitment@fenix-one.com.",
-   "last_checked_by_bell": "2026-12-21T19:30:32.469028+00:00",
+   "last_checked_by_bell": "2026-12-21T20:05:05.508002+00:00",
    "last_change_detected": "2026-12-02T23:10:26.070918+00:00",
    "categories": [
     "prop"
@@ -2961,7 +2981,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open First Actuarial's careers page for Internship Opportunities 2027 (last cycle's opened 9 Oct 2025).",
-   "last_checked_by_bell": "2026-12-21T19:29:04.070744+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:43.309160+00:00",
    "last_change_detected": "2026-10-19T17:29:48.472755+00:00",
    "categories": [
     "professional_services"
@@ -2997,7 +3017,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open flexitricity.com/about/careers: live vacancies appear on that page, each linking to its own job spec, when any are open (none on 2026-12-02).",
-   "last_checked_by_bell": "2026-12-21T19:30:32.632450+00:00",
+   "last_checked_by_bell": "2026-12-21T20:05:05.623701+00:00",
    "last_change_detected": "2026-12-02T23:10:26.216275+00:00",
    "categories": [
     "commodities"
@@ -3033,7 +3053,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open futuresfirst.com/job-list/ (filter United Kingdom) for the Swansea Market Analyst graduate programme (job 0158, posted 1 Sep 2026; hired year-round) and any new Swansea role.",
-   "last_checked_by_bell": "2026-12-21T19:29:43.128555+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:22.359128+00:00",
    "last_change_detected": "2026-12-02T23:09:21.100592+00:00",
    "categories": [
     "prop"
@@ -3237,7 +3257,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Hymans Robertson's vacancy site for the Summer Internship Programmes (Actuarial Consulting & Analytics; Pensions Governance & Investment Consulting), opened 1 Oct 2026 (30 Sep 2025 last cycle).",
-   "last_checked_by_bell": "2026-12-21T19:29:03.447629+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:42.697409+00:00",
    "last_change_detected": "2026-10-19T17:29:48.467027+00:00",
    "categories": [
     "professional_services"
@@ -3357,7 +3377,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Lansdowne's careers page, Graduate Recruitment tab: the 2027 Summer Internship Programme in London (8 weeks, graduate offers for Autumn 2028) takes CVs by email until Friday 6 November 2026; the next cycle's text replaces it there.",
-   "last_checked_by_bell": "2026-12-21T19:29:09.505665+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:48.775602+00:00",
    "last_change_detected": "2026-10-19T18:27:08.954344+00:00",
    "categories": [
     "hedge_fund"
@@ -3393,7 +3413,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open LCP's Find a role page for the Summer Internship 2027 streams (opened 5 Oct 2026; the 2026 ones 31 Aug 2025).",
-   "last_checked_by_bell": "2026-12-21T19:29:03.028494+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:42.259382+00:00",
    "last_change_detected": "2026-10-19T17:29:47.815452+00:00",
    "categories": [
     "professional_services"
@@ -3441,7 +3461,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Lockton's UK browse-jobs page (Internship / Placement) for the Insurance Summer Intern (last cycle's opened 24 Oct 2025).",
-   "last_checked_by_bell": "2026-12-21T19:29:08.904730+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:48.189215+00:00",
    "last_change_detected": "2026-10-19T17:30:25.135219+00:00",
    "categories": [
     "insurance"
@@ -3477,7 +3497,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open its ADP Workforce Now careers page (linked from lacapm.com/careers 'Join our team'): 6 Los Angeles roles on 2026-12-02, none an internship; entry-level roles there are titled 'Analyst' or 'Software Engineer I'.",
-   "last_checked_by_bell": "2026-12-21T19:29:44.097877+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:27.628484+00:00",
    "last_change_detected": "2026-12-02T23:09:22.599402+00:00",
    "categories": [
     "quant_fund"
@@ -3573,7 +3593,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open Midland Heart's jobs site for the Management Accountant - Internship (Summer) (last cycle's opened 20 Jan 2026).",
-   "last_checked_by_bell": "2026-12-21T19:29:08.906245+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:48.190659+00:00",
    "last_change_detected": "2026-10-19T17:30:25.141020+00:00",
    "categories": [
     "corporate"
@@ -3621,7 +3641,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Money Maze Podcast's paid 2-4 week London internships (production of an investment podcast) are open all year, most slots in summer, applied for by email from this page; one was last dated 13 September 2024.",
-   "last_checked_by_bell": "2026-12-21T19:28:29.844960+00:00",
+   "last_checked_by_bell": "2026-12-21T20:01:09.002278+00:00",
    "last_change_detected": "2026-10-19T17:28:48.110780+00:00",
    "categories": [
     "corporate"
@@ -3657,7 +3677,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Natrium Capital's eight-week London summer internship in chemicals M&A (for penultimate-year Chemistry and Chemical Engineering Masters students) is announced on its careers page with a job-specification PDF; the 2026 one opened about 17-19 February 2026.",
-   "last_checked_by_bell": "2026-12-21T19:28:31.382869+00:00",
+   "last_checked_by_bell": "2026-12-21T20:01:10.747497+00:00",
    "last_change_detected": "2026-10-19T17:28:51.390974+00:00",
    "categories": [
     "advisory"
@@ -3814,7 +3834,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open ordercapital.com/join-us/ for any graduate, junior or intern role (Dubai or Amsterdam); every role is an accordion item with its Location in the text.",
-   "last_checked_by_bell": "2026-12-21T19:29:43.748994+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:23.209001+00:00",
    "last_change_detected": "2026-12-02T23:09:22.189686+00:00",
    "categories": [
     "prop"
@@ -4031,7 +4051,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Revolut's Internship Programme 2027 (Strategy & Operations, Data Scientist and Analyst, Software Engineer tracks; London among other offices) opened 29 May 2026 on its own careers site; last cycle's Rev-celerator programme opened 15 June 2025.",
-   "last_checked_by_bell": "2026-12-21T19:28:40.824567+00:00",
+   "last_checked_by_bell": "2026-12-21T20:01:20.746015+00:00",
    "last_change_detected": "2026-10-19T17:29:01.453386+00:00",
    "categories": [
     "tech"
@@ -4067,7 +4087,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open saccadecapital.com, Careers, Career opportunities, for the Graduate Programme \u2013 Quantitative Research & Trading (Korea and Dubai; listed Dec 2026) and any new graduate or intern role.",
-   "last_checked_by_bell": "2026-12-21T19:29:44.090305+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:27.620271+00:00",
    "last_change_detected": "2026-12-02T23:09:22.570729+00:00",
    "categories": [
     "prop"
@@ -4151,7 +4171,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "SEB UK's London internships (corporate banking, structured finance, investment banking; 12-week or 6-month) are posted on this page and SEB's Lever board when open: January intake applies September/October, July summer intake applies in January, October intake applies May/June.",
-   "last_checked_by_bell": "2026-12-21T19:29:15.599206+00:00",
+   "last_checked_by_bell": "2026-12-21T20:03:55.336781+00:00",
    "last_change_detected": "2026-10-19T18:27:16.164828+00:00",
    "categories": [
     "bank"
@@ -4187,7 +4207,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open simplexasset.com/recruit/ for the \u65b0\u5352 (new-graduate) block: which graduation years it takes (2026 and 2027 in Dec 2026; Tokyo and Hong Kong, by email).",
-   "last_checked_by_bell": "2026-12-21T19:29:44.091956+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:27.622444+00:00",
    "last_change_detected": "2026-12-02T23:09:22.576385+00:00",
    "categories": [
     "quant_fund"
@@ -4259,7 +4279,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open sqs.cx, Careers section, 'Open roles': each role is a card applied for by email (hi@sqs.cx, links to LinkedIn/GitHub/X, no PDFs).",
-   "last_checked_by_bell": "2026-12-21T19:29:40.628295+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:19.485342+00:00",
    "last_change_detected": "2026-12-02T23:09:15.879731+00:00",
    "categories": [
     "crypto_mm",
@@ -4344,7 +4364,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Tesco's Finance Internship (summer) is applied for on its GTI early-careers site; it last opened 22 September 2025.",
-   "last_checked_by_bell": "2026-12-21T19:28:44.343974+00:00",
+   "last_checked_by_bell": "2026-12-21T20:01:24.723186+00:00",
    "last_change_detected": "2026-10-19T17:29:11.098928+00:00",
    "categories": [
     "corporate"
@@ -4356,7 +4376,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open its ADP Workforce Now board (linked from teainc.org/careers/opportunities): internships are posted year-round, in Jacksonville, FL and Bellevue, WA; on 2026-12-02 the Power Modeling Intern (Jacksonville, posted 22 Oct) and the Energy Market Analytics Intern (Bellevue, posted 1 Dec) were open.",
-   "last_checked_by_bell": "2026-12-21T19:29:44.099702+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:27.629835+00:00",
    "last_change_detected": "2026-12-02T23:09:22.605355+00:00",
    "categories": [
     "commodities"
@@ -4416,7 +4436,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open TSY Capital's career page, 'Open Roles' (2026 / 2027): internship cards applied for by email to talent@tsycapital.com.",
-   "last_checked_by_bell": "2026-12-21T19:29:40.828054+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:19.711336+00:00",
    "last_change_detected": "2026-12-02T23:09:16.158775+00:00",
    "categories": [
     "quant_fund"
@@ -4428,7 +4448,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Uber's London Business Development Intern (last opened 29 January 2026) is posted on its careers list and applied for on its university iCIMS site.",
-   "last_checked_by_bell": "2026-12-21T19:28:45.581708+00:00",
+   "last_checked_by_bell": "2026-12-21T20:01:26.470660+00:00",
    "last_change_detected": "2026-10-19T17:29:15.087880+00:00",
    "categories": [
     "tech"
@@ -4452,7 +4472,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open utr8-group.com, Careers, Current vacancies: Graduate Trader (Utrecht & Hong Kong, posted 17 Sep 2026, hired year-round) and any new role.",
-   "last_checked_by_bell": "2026-12-21T19:29:44.093449+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:27.623932+00:00",
    "last_change_detected": "2026-12-02T23:09:22.582202+00:00",
    "categories": [
     "prop"
@@ -4548,7 +4568,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open xo-energy.com/jobs for any analyst or trader ad open to new master's graduates (US only: St.",
-   "last_checked_by_bell": "2026-12-21T19:29:44.094929+00:00",
+   "last_checked_by_bell": "2026-12-21T20:04:27.625433+00:00",
    "last_change_detected": "2026-12-02T23:09:22.587956+00:00",
    "categories": [
     "commodities"
@@ -10490,7 +10510,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-21T19:58"
+   "read": "2026-12-21T20:05"
   },
   {
    "firm": "Bridgewater",
@@ -12311,7 +12331,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-21T19:58"
+   "read": "2026-12-21T20:04"
   },
   {
    "firm": "Glencore UK",
@@ -13264,7 +13284,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-21T19:58"
+   "read": "2026-12-21T20:04"
   },
   {
    "firm": "Jump Crypto",
@@ -13280,14 +13300,14 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-21T19:58"
+   "read": "2026-12-21T20:04"
   },
   {
    "firm": "Jump Trading",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-21T19:58"
+   "read": "2026-12-21T20:04"
   },
   {
    "firm": "Jump Trading",
@@ -13958,7 +13978,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-21T19:58"
+   "read": "2026-12-21T20:04"
   },
   {
    "firm": "Marshall Wace",
@@ -17139,7 +17159,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-21T19:58"
+   "read": "2026-12-21T20:04"
   },
   {
    "firm": "WorldQuant",
