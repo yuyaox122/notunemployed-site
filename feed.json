@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T12:20:07.180189+00:00",
+ "generated_at": "2026-12-22T12:25:06.782500+00:00",
  "counts": {
   "items": 745,
   "strong": 745,
   "uk": 410,
   "uk_unstated": 278,
-  "seen_24h": 8,
+  "seen_24h": 7,
   "places": "UK, Amsterdam, Dublin, remote",
   "truncated": true,
   "total": 2106,
@@ -14,7 +14,7 @@
   "firms": 893,
   "firms_blind": 216,
   "sources": 1004,
-  "postings_tracked": 97564
+  "postings_tracked": 97578
  },
  "detection": {
   "mean_latency_s": 58037.2,
@@ -388,6 +388,16 @@
  },
  "gaps": [
   {
+   "key": "workday:statestreet/wd1/Global",
+   "firm": "State Street",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 2700,
+   "n_match": 52,
+   "n_off_desk": 77,
+   "reason": "source is error"
+  },
+  {
    "key": "workday:bakerhughes/wd5/BakerHughes",
    "firm": "Baker Hughes",
    "tier": "C",
@@ -395,6 +405,16 @@
    "n_total": 1697,
    "n_match": 30,
    "n_off_desk": 54,
+   "reason": "source is error"
+  },
+  {
+   "key": "workday:visa/wd5/Visa",
+   "firm": "Visa",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 1443,
+   "n_match": 25,
+   "n_off_desk": 17,
    "reason": "source is error"
   },
   {
@@ -538,16 +558,6 @@
    "reason": "source is error"
   },
   {
-   "key": "workday:wellington/wd5/External",
-   "firm": "Wellington",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 219,
-   "n_match": 32,
-   "n_off_desk": 0,
-   "reason": "source is error"
-  },
-  {
    "key": "sitemap:https://hiscox.wd3.myworkdayjobs.com/Hiscox_External_Site/siteMap.xml",
    "firm": "Hiscox",
    "tier": "B",
@@ -608,16 +618,6 @@
    "reason": "source is error"
   },
   {
-   "key": "workday:pimco/wd1/pimco-careers",
-   "firm": "PIMCO",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 190,
-   "n_match": 10,
-   "n_off_desk": 24,
-   "reason": "source is error"
-  },
-  {
    "key": "workday:ameriprise/wd5/Ameriprise",
    "firm": "Columbia Threadneedle Investments",
    "tier": "C",
@@ -632,10 +632,10 @@
    "firm": "Wise",
    "tier": "B",
    "kind": "no-early-careers",
-   "n_total": 172,
+   "n_total": 174,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "172 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
+   "reason": "174 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
    "key": "sitemap:https://careers.legalandgeneral.com/vacanciessitemap.xml",
@@ -828,6 +828,16 @@
    "reason": "97 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
+   "key": "oracle:eoff.fa.em1.ukg.oraclecloud.com",
+   "firm": "Bank of England",
+   "tier": "C",
+   "kind": "no-early-careers",
+   "n_total": 96,
+   "n_match": 0,
+   "n_off_desk": 0,
+   "reason": "96 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
+  },
+  {
    "key": "greenhouse:alphafmcroles",
    "firm": "Alpha FMC",
    "tier": "B",
@@ -836,16 +846,6 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "95 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
-  },
-  {
-   "key": "oracle:eoff.fa.em1.ukg.oraclecloud.com",
-   "firm": "Bank of England",
-   "tier": "C",
-   "kind": "no-early-careers",
-   "n_total": 94,
-   "n_match": 0,
-   "n_off_desk": 0,
-   "reason": "94 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
    "key": "workday:lombardodier/wd3/Lombard_Odier_Careers",
@@ -961,11 +961,11 @@
    "key": "workday:carlyle/wd1/Carlyle",
    "firm": "The Carlyle Group",
    "tier": "C",
-   "kind": "error",
+   "kind": "off-desk-only",
    "n_total": 80,
    "n_match": 0,
    "n_off_desk": 6,
-   "reason": "source is error"
+   "reason": "80 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
    "key": "workday:guidehouse/wd1/External",
@@ -1748,6 +1748,16 @@
    "reason": "source is error"
   },
   {
+   "key": "workday:aviva/wd1/Aviva_Investors_External",
+   "firm": "Aviva Investors",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 16,
+   "n_match": 0,
+   "n_off_desk": 0,
+   "reason": "source is error"
+  },
+  {
    "key": "workday:gunvor/wd3/Gunvor_Careers",
    "firm": "Gunvor",
    "tier": "C",
@@ -1765,6 +1775,16 @@
    "n_total": 15,
    "n_match": 1,
    "n_off_desk": 3,
+   "reason": "source is error"
+  },
+  {
+   "key": "workday:viterra/wd3/External-CAN",
+   "firm": "Viterra",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 15,
+   "n_match": 0,
+   "n_off_desk": 1,
    "reason": "source is error"
   },
   {
@@ -1855,16 +1875,6 @@
    "n_total": 4,
    "n_match": 0,
    "n_off_desk": 2,
-   "reason": "source is error"
-  },
-  {
-   "key": "workday:bailliegifford/wd3/BaillieGiffordEarlyCareers",
-   "firm": "Baillie Gifford",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 3,
-   "n_match": 2,
-   "n_off_desk": 0,
    "reason": "source is error"
   },
   {
@@ -2401,7 +2411,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open aramcotrading.com's how-to-apply page for the London Summer Intern (last opened 21 May 2026).",
-   "last_checked_by_bell": "2026-12-22T11:51:22.804055+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:06.139713+00:00",
    "last_change_detected": "2026-10-19T17:22:10.302310+00:00",
    "categories": [
     "commodities"
@@ -2425,7 +2435,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Exploring Ares: Diversity in Alternative Investing, Ares's London first-year programme, opened 22 January 2026 (closed 8 February) in its apptrkr campaign: open Ares's campus recruiting page from late January and follow its apptrkr link.",
-   "last_checked_by_bell": "2026-12-22T11:51:23.354492+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:06.714810+00:00",
    "last_change_detected": "2026-11-19T15:52:13.582287+00:00",
    "categories": [
     "quant_fund"
@@ -2461,7 +2471,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open augustaco.com/careers for the Investment Banking Analyst internship (last opened 25 Nov 2025, by email).",
-   "last_checked_by_bell": "2026-12-22T11:51:23.415275+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:06.791852+00:00",
    "last_change_detected": "2026-10-19T17:22:11.489696+00:00",
    "categories": [
     "advisory"
@@ -2618,7 +2628,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Cabot's London Investments/Asset Management Intern (last opened 14 Nov 2025): open its careers page's Open Positions (Paylocity) and look.",
-   "last_checked_by_bell": "2026-12-22T11:51:39.488918+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:16.975650+00:00",
    "last_change_detected": "2026-10-19T17:22:32.329140+00:00",
    "categories": [
     "real_estate"
@@ -2666,7 +2676,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its Private Equity Spring Insight (London) is applied for on the firm's apptrkr campaign; last cycle 9 Dec to 22 Jan.",
-   "last_checked_by_bell": "2026-12-22T11:51:40.161737+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:17.640690+00:00",
    "last_change_detected": "2026-10-19T17:22:46.348746+00:00",
    "categories": [
     "private_equity"
@@ -2714,7 +2724,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Charles Taylor's summer internships (last opened 23 Feb 2025): open its vacancies page, filter by Internship.",
-   "last_checked_by_bell": "2026-12-22T11:51:40.667442+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:18.083509+00:00",
    "last_change_detected": "2026-10-19T17:22:47.957114+00:00",
    "categories": [
     "insurance"
@@ -2786,7 +2796,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open the careers page's Current vacancies (and Greenhouse EU climateinvestment, in case it returns).",
-   "last_checked_by_bell": "2026-12-22T11:51:42.036457+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:19.739056+00:00",
    "last_change_detected": "2026-10-19T17:22:50.114109+00:00",
    "categories": [
     "private_equity"
@@ -2932,7 +2942,7 @@
    "kind": "manual",
    "stage": null,
    "why": "DCL's summer internships (last opened 12 Feb 2025) are by email or form: open its work-with-us page.",
-   "last_checked_by_bell": "2026-12-22T11:51:42.261104+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:19.936123+00:00",
    "last_change_detected": "2026-10-19T17:23:00.073854+00:00",
    "categories": [
     "insurance"
@@ -3004,7 +3014,7 @@
    "kind": "manual",
    "stage": null,
    "why": "E.ON's UK trading internships in Coventry (last cycle Structured Trading Intern and Short-Term Trading Intern) are posted on its SuccessFactors careers site under careers.eon.com/uk/job/: search it for 'trading intern'.",
-   "last_checked_by_bell": "2026-12-22T11:51:42.261985+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:19.937590+00:00",
    "last_change_detected": "2026-11-11T23:07:20.258612+00:00",
    "categories": [
     "commodities"
@@ -3052,7 +3062,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open enstarearlycareers.ambertrack.co.uk and careers.enstargroup.com for the London Summer Internship Programme (last opened 9 Apr 2026).",
-   "last_checked_by_bell": "2026-12-22T11:51:56.072403+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:34.030644+00:00",
    "last_change_detected": "2026-10-19T17:23:01.238900+00:00",
    "categories": [
     "insurance"
@@ -3329,7 +3339,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open gneiss.energy/careers for the summer internship (last opened 22 Dec 2025).",
-   "last_checked_by_bell": "2026-12-22T11:51:56.854620+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:36.694726+00:00",
    "last_change_detected": "2026-10-19T17:23:07.044644+00:00",
    "categories": [
     "advisory"
@@ -3365,7 +3375,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open hartreepartners.com/careers for London internships.",
-   "last_checked_by_bell": "2026-12-22T11:51:57.448986+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:37.323921+00:00",
    "last_change_detected": "2026-10-19T17:23:10.984447+00:00",
    "categories": [
     "commodities"
@@ -3401,7 +3411,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Open Howden's insight-programmes page for Adventure: Exploring Reinsurance (last opened 16 Mar 2026).",
-   "last_checked_by_bell": "2026-12-22T11:51:57.449916+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:37.324810+00:00",
    "last_change_detected": "2026-10-19T17:23:10.989949+00:00",
    "categories": [
     "insurance"
@@ -3449,7 +3459,7 @@
    "kind": "manual",
    "stage": null,
    "why": "iAM Capital's summer internship is by email; there is no page to read.",
-   "last_checked_by_bell": "2026-12-22T11:51:57.450735+00:00",
+   "last_checked_by_bell": "2026-12-22T12:24:37.325715+00:00",
    "last_change_detected": "2026-10-19T17:23:10.995724+00:00",
    "categories": [
     "asset_manager"
@@ -3473,7 +3483,7 @@
    "kind": "manual",
    "stage": null,
    "why": "The IFS's Economic Research Summer Intern: open its jobs page and look; applications are on Applied, closing 17 January 2027.",
-   "last_checked_by_bell": "2026-12-22T11:47:45.745097+00:00",
+   "last_checked_by_bell": "2026-12-22T12:20:21.600303+00:00",
    "last_change_detected": "2026-11-01T22:47:30.717857+00:00",
    "categories": [
     "corporate"
@@ -3737,7 +3747,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Future Black Leaders (last opened 27 January 2026), the Future Talent Programme (4 February) and McKinsey Discover (1 March) are on mckinsey.com, which does not answer bell: open it and look.",
-   "last_checked_by_bell": "2026-12-22T11:48:44.702611+00:00",
+   "last_checked_by_bell": "2026-12-22T12:21:23.708634+00:00",
    "last_change_detected": "2026-10-16T20:34:41.452674+00:00",
    "categories": [
     "consulting"
@@ -3833,7 +3843,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its campus programmes are read from www.morganstanley.com's own list since 2026-10-15; the London spring insights have not yet been seen there (they opened in January last cycle): open it and look.",
-   "last_checked_by_bell": "2026-12-22T11:49:28.428181+00:00",
+   "last_checked_by_bell": "2026-12-22T12:22:08.548882+00:00",
    "last_change_detected": "2026-09-07T17:28:47.087213+00:00",
    "categories": [
     "bank"
@@ -3869,7 +3879,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its careers host answers 403 to an honest user agent and its Workday site disallows crawlers: open it and look.",
-   "last_checked_by_bell": "2026-12-22T11:49:36.688459+00:00",
+   "last_checked_by_bell": "2026-12-22T12:22:20.449133+00:00",
    "last_change_detected": "2026-10-14T10:02:52.715332+00:00",
    "categories": [
     "bank"
@@ -3906,7 +3916,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its campus board is read since 2026-10-15, but it has answered a proof-of-work bot check bell does not solve on and off: open it and look.",
-   "last_checked_by_bell": "2026-12-22T11:49:47.779686+00:00",
+   "last_checked_by_bell": "2026-12-22T12:22:31.730997+00:00",
    "last_change_detected": "2026-10-14T09:33:26.338395+00:00",
    "categories": [
     "bank"
@@ -3966,7 +3976,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Applications by email only; no vacancy list on the careers page.",
-   "last_checked_by_bell": "2026-12-22T11:49:47.840208+00:00",
+   "last_checked_by_bell": "2026-12-22T12:22:31.786931+00:00",
    "last_change_detected": "2026-10-05T20:32:14.041435+00:00",
    "categories": [
     "commodities"
@@ -4075,7 +4085,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its Summer Work Placement (last opened 10 December 2025) is on an Eploy board behind a bot challenge: open it and look.",
-   "last_checked_by_bell": "2026-12-22T11:50:17.854796+00:00",
+   "last_checked_by_bell": "2026-12-22T12:22:59.753572+00:00",
    "last_change_detected": "2026-10-16T20:36:07.861070+00:00",
    "categories": [
     "professional_services"
@@ -4111,7 +4121,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its readable board (the Jibe front) held no UK roles of 155, and its iCIMS host refuses everyone.",
-   "last_checked_by_bell": "2026-12-22T11:50:17.964855+00:00",
+   "last_checked_by_bell": "2026-12-22T12:22:59.859915+00:00",
    "last_change_detected": "2026-10-16T20:36:08.480635+00:00",
    "categories": [
     "asset_manager"
@@ -4195,7 +4205,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its UK spring programmes are on GTI, whose robots.txt refuses every crawler: open it and look.",
-   "last_checked_by_bell": "2026-12-22T11:50:19.513735+00:00",
+   "last_checked_by_bell": "2026-12-22T12:23:01.225934+00:00",
    "last_change_detected": "2026-10-14T10:03:42.526159+00:00",
    "categories": [
     "bank"
@@ -4207,7 +4217,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its Spring into Rede programme is applied for on a recruiter's campaign page bell cannot list: open it and look.",
-   "last_checked_by_bell": "2026-12-22T11:50:19.807099+00:00",
+   "last_checked_by_bell": "2026-12-22T12:23:01.632847+00:00",
    "last_change_detected": "2026-10-15T21:49:15.847014+00:00",
    "categories": [
     "advisory"
@@ -4255,7 +4265,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Its RCM Internship Programme (last opened 1 Nov) is applied for on a recruiter's apptrkr campaign whose name is known only once it opens: open the careers page and look.",
-   "last_checked_by_bell": "2026-12-22T11:50:20.163623+00:00",
+   "last_checked_by_bell": "2026-12-22T12:23:01.836570+00:00",
    "last_change_detected": "2026-10-17T14:35:09.747872+00:00",
    "categories": [
     "quant_fund"
@@ -4291,7 +4301,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its spring insight programme is on a script-built Clevry site bell cannot read: open it and look.",
-   "last_checked_by_bell": "2026-12-22T11:50:33.840077+00:00",
+   "last_checked_by_bell": "2026-12-22T12:23:15.722311+00:00",
    "last_change_detected": "2026-10-14T10:03:59.514165+00:00",
    "categories": [
     "bank"
@@ -4423,7 +4433,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Open careers.sky.com/earlycareers/internships and look for the Females into Finance and Black Heritage insight weeks and their apply links.",
-   "last_checked_by_bell": "2026-12-22T11:50:35.819187+00:00",
+   "last_checked_by_bell": "2026-12-22T12:23:17.758126+00:00",
    "last_change_detected": "2026-10-16T20:37:01.027631+00:00",
    "categories": [
     "corporate"
@@ -10696,7 +10706,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T12:20"
+   "read": "2026-12-22T12:24"
   },
   {
    "firm": "Bridgewater",
@@ -12123,7 +12133,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T10:53"
+   "read": "2026-12-22T12:24"
   },
   {
    "firm": "Financial Conduct Authority",
@@ -12538,7 +12548,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T12:19"
+   "read": "2026-12-22T12:24"
   },
   {
    "firm": "Glencore UK",
@@ -13484,7 +13494,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T12:19"
+   "read": "2026-12-22T12:24"
   },
   {
    "firm": "Jump Crypto",
@@ -13500,14 +13510,14 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T12:19"
+   "read": "2026-12-22T12:24"
   },
   {
    "firm": "Jump Trading",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T12:19"
+   "read": "2026-12-22T12:24"
   },
   {
    "firm": "Jump Trading",
@@ -13791,7 +13801,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:48"
+   "read": "2026-12-22T12:20"
   },
   {
    "firm": "Lenovo",
@@ -14148,7 +14158,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:48"
+   "read": "2026-12-22T12:21"
   },
   {
    "firm": "Marsh McLennan",
@@ -14176,7 +14186,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T12:19"
+   "read": "2026-12-22T12:24"
   },
   {
    "firm": "Marshall Wace",
@@ -14308,7 +14318,7 @@
    "stage": "placement",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:48"
+   "read": "2026-12-22T12:21"
   },
   {
    "firm": "Metabit Trading",
@@ -14366,7 +14376,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:49"
+   "read": "2026-12-22T12:21"
   },
   {
    "firm": "Millennium",
@@ -14457,7 +14467,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:49"
+   "read": "2026-12-22T12:21"
   },
   {
    "firm": "MongoDB",
@@ -14473,7 +14483,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:54"
+   "read": "2026-12-22T12:21"
   },
   {
    "firm": "Moody's",
@@ -14636,7 +14646,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T09:49"
+   "read": "2026-12-22T12:22"
   },
   {
    "firm": "NatWest Markets",
@@ -15006,7 +15016,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:49"
+   "read": "2026-12-22T12:22"
   },
   {
    "firm": "Oxford Properties Group",
@@ -15094,7 +15104,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:51"
+   "read": "2026-12-22T12:24"
   },
   {
    "firm": "Palantir",
@@ -15279,7 +15289,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T10:50"
+   "read": "2026-12-22T12:22"
   },
   {
    "firm": "PIMCO",
@@ -15827,7 +15837,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:50"
+   "read": "2026-12-22T12:23"
   },
   {
    "firm": "Rotman European Trading Competition (LUISS)",
@@ -16018,7 +16028,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:50"
+   "read": "2026-12-22T12:23"
   },
   {
    "firm": "Schroders",
@@ -16195,7 +16205,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:50"
+   "read": "2026-12-22T12:23"
   },
   {
    "firm": "SmartestEnergy",
@@ -16649,7 +16659,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:50"
+   "read": "2026-12-22T12:23"
   },
   {
    "firm": "TD Securities",
@@ -16902,7 +16912,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:51"
+   "read": "2026-12-22T12:23"
   },
   {
    "firm": "Two Sigma",
@@ -17179,7 +17189,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:51"
+   "read": "2026-12-22T12:23"
   },
   {
    "firm": "Wellington",
@@ -17202,7 +17212,7 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T04:53"
+   "read": "2026-12-22T12:23"
   },
   {
    "firm": "Wells Fargo",
@@ -17351,14 +17361,14 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T11:51"
+   "read": "2026-12-22T12:23"
   },
   {
    "firm": "WorldQuant",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-22T12:19"
+   "read": "2026-12-22T12:24"
   },
   {
    "firm": "WorldQuant",
