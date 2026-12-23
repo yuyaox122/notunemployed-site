@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:55:06.437946+00:00",
+ "generated_at": "2026-12-23T03:00:07.030611+00:00",
  "counts": {
   "items": 748,
   "strong": 748,
@@ -8,16 +8,16 @@
   "seen_24h": 2,
   "places": "UK, Amsterdam, Dublin, remote",
   "truncated": true,
-  "total": 2103,
+  "total": 2102,
   "truncated_uk": 14,
   "page_gone": 200,
   "firms": 893,
   "firms_blind": 216,
   "sources": 1004,
-  "postings_tracked": 98278
+  "postings_tracked": 98280
  },
  "detection": {
-  "mean_latency_s": 62626.0,
+  "mean_latency_s": 62625.8,
   "median_latency_s": 842.5,
   "sampled": 638,
   "by_tier": {
@@ -28,7 +28,7 @@
     "sampled": 64
    },
    "B": {
-    "mean_latency_s": 77508.8,
+    "mean_latency_s": 77508.6,
     "median_latency_s": 1006.3,
     "under_60s": 8,
     "sampled": 507
@@ -630,16 +630,6 @@
    "reason": "197 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
   },
   {
-   "key": "workday:pimco/wd1/pimco-careers",
-   "firm": "PIMCO",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 196,
-   "n_match": 10,
-   "n_off_desk": 24,
-   "reason": "source is error"
-  },
-  {
    "key": "workday:ameriprise/wd5/Ameriprise",
    "firm": "Columbia Threadneedle Investments",
    "tier": "C",
@@ -798,16 +788,6 @@
    "n_match": 0,
    "n_off_desk": 0,
    "reason": "93 postings, none early-careers \u2014 campus pipeline is probably elsewhere"
-  },
-  {
-   "key": "workday:lombardodier/wd3/Lombard_Odier_Careers",
-   "firm": "Lombard Odier",
-   "tier": "C",
-   "kind": "error",
-   "n_total": 93,
-   "n_match": 27,
-   "n_off_desk": 6,
-   "reason": "source is error"
   },
   {
    "key": "workday:nb/wd1/NBCareers",
@@ -1420,16 +1400,6 @@
    "reason": "32 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
-   "key": "workday:peak6group/wd1/peak6",
-   "firm": "PEAK6",
-   "tier": "B",
-   "kind": "error",
-   "n_total": 31,
-   "n_match": 3,
-   "n_off_desk": 0,
-   "reason": "source is error"
-  },
-  {
    "key": "workday:td/wd3/TD_Bank_Careers",
    "firm": "TD Securities",
    "tier": "C",
@@ -1608,6 +1578,16 @@
    "n_match": 0,
    "n_off_desk": 3,
    "reason": "25 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
+  },
+  {
+   "key": "workday:vhr_orbis/wd3/Orbis_Careers",
+   "firm": "Orbis",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 22,
+   "n_match": 2,
+   "n_off_desk": 1,
+   "reason": "source is error"
   },
   {
    "key": "workday:jupiteram/wd3/jupiter_careers",
@@ -3619,7 +3599,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Future Black Leaders (last opened 27 January 2026), the Future Talent Programme (4 February) and McKinsey Discover (1 March) are on mckinsey.com, which does not answer bell: open it and look.",
-   "last_checked_by_bell": "2026-12-23T02:21:38.133750+00:00",
+   "last_checked_by_bell": "2026-12-23T02:56:05.591190+00:00",
    "last_change_detected": "2026-10-16T20:34:41.452674+00:00",
    "categories": [
     "consulting"
@@ -3715,7 +3695,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its campus programmes are read from www.morganstanley.com's own list since 2026-10-15; the London spring insights have not yet been seen there (they opened in January last cycle): open it and look.",
-   "last_checked_by_bell": "2026-12-23T02:22:21.551958+00:00",
+   "last_checked_by_bell": "2026-12-23T02:57:10.592921+00:00",
    "last_change_detected": "2026-09-07T17:28:47.087213+00:00",
    "categories": [
     "bank"
@@ -3751,7 +3731,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its careers host answers 403 to an honest user agent and its Workday site disallows crawlers: open it and look.",
-   "last_checked_by_bell": "2026-12-23T02:22:33.779253+00:00",
+   "last_checked_by_bell": "2026-12-23T02:57:41.977751+00:00",
    "last_change_detected": "2026-10-14T10:02:52.715332+00:00",
    "categories": [
     "bank"
@@ -3788,7 +3768,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its campus board is read since 2026-10-15, but it has answered a proof-of-work bot check bell does not solve on and off: open it and look.",
-   "last_checked_by_bell": "2026-12-23T02:22:44.771443+00:00",
+   "last_checked_by_bell": "2026-12-23T02:58:12.372684+00:00",
    "last_change_detected": "2026-10-14T09:33:26.338395+00:00",
    "categories": [
     "bank"
@@ -3848,7 +3828,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Applications by email only; no vacancy list on the careers page.",
-   "last_checked_by_bell": "2026-12-23T02:22:44.836724+00:00",
+   "last_checked_by_bell": "2026-12-23T02:58:12.438996+00:00",
    "last_change_detected": "2026-10-05T20:32:14.041435+00:00",
    "categories": [
     "commodities"
@@ -3957,7 +3937,7 @@
    "kind": "manual",
    "stage": "spring",
    "why": "Its Summer Work Placement (last opened 10 December 2025) is on an Eploy board behind a bot challenge: open it and look.",
-   "last_checked_by_bell": "2026-12-23T02:23:17.850118+00:00",
+   "last_checked_by_bell": "2026-12-23T02:59:08.558254+00:00",
    "last_change_detected": "2026-10-16T20:36:07.861070+00:00",
    "categories": [
     "professional_services"
@@ -10578,7 +10558,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:55"
+   "read": "2026-12-23T02:58"
   },
   {
    "firm": "Bridgewater",
@@ -12420,7 +12400,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:54"
+   "read": "2026-12-23T02:58"
   },
   {
    "firm": "Glencore UK",
@@ -13365,7 +13345,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:54"
+   "read": "2026-12-23T02:58"
   },
   {
    "firm": "Jump Crypto",
@@ -13381,14 +13361,14 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:54"
+   "read": "2026-12-23T02:58"
   },
   {
    "firm": "Jump Trading",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:54"
+   "read": "2026-12-23T02:58"
   },
   {
    "firm": "Jump Trading",
@@ -14029,7 +14009,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:21"
+   "read": "2026-12-23T02:55"
   },
   {
    "firm": "Marsh McLennan",
@@ -14057,7 +14037,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:54"
+   "read": "2026-12-23T02:58"
   },
   {
    "firm": "Marshall Wace",
@@ -14189,7 +14169,7 @@
    "stage": "placement",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:21"
+   "read": "2026-12-23T02:56"
   },
   {
    "firm": "Metabit Trading",
@@ -14247,7 +14227,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:21"
+   "read": "2026-12-23T02:56"
   },
   {
    "firm": "Millennium",
@@ -14281,14 +14261,9 @@
    "firm": "Millennium",
    "stage": "intern",
    "cycle": 2028,
-   "state": "open",
+   "state": "closed",
    "first": "2026-12-23T02:21",
-   "open": 1,
-   "unlisted": 1,
-   "unlisted_in": [
-    "Hong Kong"
-   ],
-   "unlisted_url": "https://mlp.eightfold.ai/careers/job/755959802654"
+   "last": "2026-12-23T02:56"
   },
   {
    "firm": "Mizuho",
@@ -14351,7 +14326,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:22"
+   "read": "2026-12-23T02:56"
   },
   {
    "firm": "MongoDB",
@@ -14367,7 +14342,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:25"
+   "read": "2026-12-23T02:56"
   },
   {
    "firm": "Moody's",
@@ -14900,7 +14875,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:22"
+   "read": "2026-12-23T02:58"
   },
   {
    "firm": "Oxford Properties Group",
@@ -15173,7 +15148,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T01:50"
+   "read": "2026-12-23T02:59"
   },
   {
    "firm": "PIMCO",
@@ -17257,7 +17232,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-23T02:54"
+   "read": "2026-12-23T02:58"
   },
   {
    "firm": "WorldQuant",
