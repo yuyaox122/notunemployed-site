@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:00:07.057276+00:00",
+ "generated_at": "2026-12-26T10:05:06.770313+00:00",
  "counts": {
   "items": 748,
   "strong": 748,
@@ -940,6 +940,16 @@
    "reason": "source is error"
   },
   {
+   "key": "workday:ig/wd103/EXT_IG",
+   "firm": "IG Group",
+   "tier": "C",
+   "kind": "error",
+   "n_total": 84,
+   "n_match": 2,
+   "n_off_desk": 0,
+   "reason": "source is error"
+  },
+  {
    "key": "workday:woodmac/wd3/woodmaccareers",
    "firm": "Wood Mackenzie",
    "tier": "C",
@@ -1203,11 +1213,11 @@
    "key": "workday:hkex/wd3/HKEXCareerPage",
    "firm": "London Metal Exchange",
    "tier": "C",
-   "kind": "error",
+   "kind": "off-desk-only",
    "n_total": 49,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "source is error"
+   "reason": "49 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
    "key": "workday:mastercard/wd1/Campus",
@@ -1283,11 +1293,11 @@
    "key": "workday:cmcmarkets/wd3/CMC_Markets_Careers",
    "firm": "CMC Markets",
    "tier": "C",
-   "kind": "error",
+   "kind": "off-desk-only",
    "n_total": 44,
    "n_match": 0,
    "n_off_desk": 1,
-   "reason": "source is error"
+   "reason": "44 postings, early-careers rows present but none on a desk we watch \u2014 check the desk vocabulary before looking for another board"
   },
   {
    "key": "greenhouse:super",
@@ -1833,11 +1843,11 @@
    "key": "linklist:https://www.tradias.de/careers/",
    "firm": "Tradias",
    "tier": "B",
-   "kind": "error",
+   "kind": "blocked",
    "n_total": 3,
    "n_match": 0,
    "n_off_desk": 0,
-   "reason": "source is error"
+   "reason": "source is blocked"
   },
   {
    "key": "workday:virtus/wd5/VirtusCareers",
@@ -2324,7 +2334,7 @@
    "kind": "manual",
    "stage": null,
    "why": "AMT's careers page (amt.co.uk/careers/): CV contact form only; it lists no vacancies.",
-   "last_checked_by_bell": "2026-12-26T09:31:13.765586+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:45.693232+00:00",
    "last_change_detected": "2026-12-02T23:43:28.102063+00:00",
    "categories": [
     "commodities"
@@ -2770,7 +2780,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Concord's careers page (concordltd.com/careers): CV upload only, no vacancies.",
-   "last_checked_by_bell": "2026-12-26T09:31:15.846199+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:47.910818+00:00",
    "last_change_detected": "2026-12-02T23:43:43.225583+00:00",
    "categories": [
     "commodities"
@@ -2879,7 +2889,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Czarnikow's careers page (czarnikow.com/careers/, 'Our vacancies'): look for its interns and graduate roles, London; the list is an embedded Cezanne/Occupop widget bell cannot read.",
-   "last_checked_by_bell": "2026-12-26T09:31:13.763868+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:45.689615+00:00",
    "last_change_detected": "2026-12-02T23:43:28.096248+00:00",
    "categories": [
     "commodities"
@@ -2940,7 +2950,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Drax's Cornerstone careers site (linked from drax.com/careers/): look for the graduate schemes and year-in-industry placements, which Drax advertises once a year on the academic calendar; its Trading & Optimisation and Biomass Trading teams hire in the UK.",
-   "last_checked_by_bell": "2026-12-26T09:31:13.297580+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:45.170489+00:00",
    "last_change_detected": "2026-12-02T23:43:27.149772+00:00",
    "categories": [
     "commodities"
@@ -3469,7 +3479,7 @@
    "kind": "manual",
    "stage": null,
    "why": "InterGen's careers page (intergen.com/about-us/careers/): the 'Open positions' block, for the Graduate Shift Trader role (Edinburgh trading desk), which it has advertised in past graduate seasons.",
-   "last_checked_by_bell": "2026-12-26T09:31:35.305208+00:00",
+   "last_checked_by_bell": "2026-12-26T10:01:08.532379+00:00",
    "last_change_detected": "2026-12-02T23:44:28.607144+00:00",
    "categories": [
     "commodities"
@@ -3601,7 +3611,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Lingjun Investment (\u7075\u5747\u6295\u8d44) campus hiring: open its Moka campus portal (or lingjuninvest.com, \u6821\u56ed\u62db\u8058) and look for this cycle's \u6821\u62db/\u5b9e\u4e60 roles.",
-   "last_checked_by_bell": "2026-12-26T09:30:30.175366+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:15.959570+00:00",
    "last_change_detected": "2026-12-02T23:15:31.574764+00:00",
    "categories": [
     "quant_fund"
@@ -3685,7 +3695,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Marquette Partners: open its careers page and look for a junior or graduate trader role; applications by email.",
-   "last_checked_by_bell": "2026-12-26T09:30:30.178483+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:15.965003+00:00",
    "last_change_detected": "2026-12-02T23:15:31.585911+00:00",
    "categories": [
     "prop"
@@ -3697,7 +3707,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Matchbook (betting exchange, London): matchbook.com/careers is a script-built page with no roles in its HTML; check it by hand for trading or quant roles.",
-   "last_checked_by_bell": "2026-12-26T09:31:17.851566+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:50.933853+00:00",
    "last_change_detected": "2026-12-02T23:43:46.598938+00:00",
    "categories": [
     "betting"
@@ -3721,7 +3731,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Meridian & Saturn Capital: open the careers section of mscapital.sg and look for Quant Intern or entry-level roles (Singapore, Hong Kong).",
-   "last_checked_by_bell": "2026-12-26T09:30:30.182926+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:15.975976+00:00",
    "last_change_detected": "2026-12-02T23:15:31.602863+00:00",
    "categories": [
     "quant_fund"
@@ -3733,7 +3743,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Mesh Capital: open its careers page and see whether it lists anything other than no open positions.",
-   "last_checked_by_bell": "2026-12-26T09:30:30.181472+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:15.972245+00:00",
    "last_change_detected": "2026-12-02T23:15:31.597150+00:00",
    "categories": [
     "prop"
@@ -3757,7 +3767,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Millburn: its Emerging Professional Inquiries page takes interns and graduates through one standing form; check it once a cycle.",
-   "last_checked_by_bell": "2026-12-26T09:30:30.179999+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:15.968379+00:00",
    "last_change_detected": "2026-12-02T23:15:31.591564+00:00",
    "categories": [
     "quant_fund"
@@ -3769,7 +3779,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Minghong Investment (\u660e\u6c6f\u6295\u8d44): open join.mhfunds.com and look for \u6821\u62db/\u5b9e\u4e60 roles (Shanghai, Hong Kong).",
-   "last_checked_by_bell": "2026-12-26T09:30:30.177003+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:15.963306+00:00",
    "last_change_detected": "2026-12-02T23:15:31.580334+00:00",
    "categories": [
     "quant_fund"
@@ -3853,7 +3863,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Neowise Labs: look at the Open positions on its home page for a junior or intern role.",
-   "last_checked_by_bell": "2026-12-26T09:30:30.184360+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:15.978639+00:00",
    "last_change_detected": "2026-12-02T23:15:31.608754+00:00",
    "categories": [
     "prop",
@@ -3890,7 +3900,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Northstar Quant: look at jobs.pyjamahr.com/northstarquant for an intern or graduate quant role (all Mumbai; none on 2026-12-02).",
-   "last_checked_by_bell": "2026-12-26T09:30:30.447003+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:16.156549+00:00",
    "last_change_detected": "2026-12-02T23:15:31.930955+00:00",
    "categories": [
     "quant_fund"
@@ -3914,7 +3924,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Numerai: look at wellfound.com/company/numerai/jobs (its site's Careers link) for any research or engineering intern or graduate role; none was open on 2026-12-02.",
-   "last_checked_by_bell": "2026-12-26T09:30:30.445497+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:16.153675+00:00",
    "last_change_detected": "2026-12-02T23:15:31.925392+00:00",
    "categories": [
     "quant_fund"
@@ -3950,7 +3960,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Oddschecker / FairPlay Sports Media (London): fairplaysportsmedia.com/careers lists open roles synced from LinkedIn; check it by hand for data-science or odds roles.",
-   "last_checked_by_bell": "2026-12-26T09:31:17.853388+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:50.936087+00:00",
    "last_change_detected": "2026-12-02T23:43:46.611236+00:00",
    "categories": [
     "betting"
@@ -3962,7 +3972,7 @@
    "kind": "manual",
    "stage": null,
    "why": "One Eleven Capital (111 Capital, Paris): no job list; the Career section on 111cap.com invites full-time and internship applications by email to careers@111cap.com.",
-   "last_checked_by_bell": "2026-12-26T09:30:30.448439+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:16.160534+00:00",
    "last_change_detected": "2026-12-02T23:15:31.936452+00:00",
    "categories": [
     "quant_fund"
@@ -3974,7 +3984,7 @@
    "kind": "manual",
    "stage": null,
    "why": "ORA Traders (Amsterdam): oratraders.com/vacancies/ said there were no openings on 2026-12-02.",
-   "last_checked_by_bell": "2026-12-26T09:30:30.584108+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:16.328433+00:00",
    "last_change_detected": "2026-12-02T23:15:32.103825+00:00",
    "categories": [
     "prop"
@@ -4010,7 +4020,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Paladan Capital: no careers page; paladan.com offers only contact@paladan.capital.",
-   "last_checked_by_bell": "2026-12-26T09:30:31.068787+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:16.821165+00:00",
    "last_change_detected": "2026-12-02T23:15:32.915718+00:00",
    "categories": [
     "prop",
@@ -4059,7 +4069,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Plutus Research (Bangalore): the careers page lists roles as text with no links; check it for a new quant researcher, intern or graduate heading.",
-   "last_checked_by_bell": "2026-12-26T09:30:33.656032+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:19.457533+00:00",
    "last_change_detected": "2026-12-02T23:15:52.532745+00:00",
    "categories": [
     "prop"
@@ -4095,7 +4105,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Priogen: the careers page priogen.com/career/ embeds a Greenhouse board (priogen) that answered 404 on 2026-12-02.",
-   "last_checked_by_bell": "2026-12-26T09:30:35.471305+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:21.566438+00:00",
    "last_change_detected": "2026-12-02T23:15:54.831666+00:00",
    "categories": [
     "commodities"
@@ -4107,7 +4117,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Qraft Technologies (Seoul): look at qraft.careers.team/job-descriptions for an intern (\uc778\ud134) or new-graduate (\uc2e0\uc785) researcher role; titles are in Korean.",
-   "last_checked_by_bell": "2026-12-26T09:30:35.693880+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:21.835563+00:00",
    "last_change_detected": "2026-12-02T23:15:55.217414+00:00",
    "categories": [
     "asset_manager"
@@ -4119,7 +4129,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Quantedge (Singapore): quantedge.com/careers lists openings as cards with an Apply Now form; the 2027 Analyst (Technology) intake was open on 2026-12-02.",
-   "last_checked_by_bell": "2026-12-26T09:30:52.727841+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:33.141355+00:00",
    "last_change_detected": "2026-12-02T23:16:08.199264+00:00",
    "categories": [
     "quant_fund"
@@ -4131,7 +4141,7 @@
    "kind": "manual",
    "stage": "intern",
    "why": "Open quantlab.com/careers.html (Houston quant trading firm): its Jobvite list is drawn inside an iframe by script.",
-   "last_checked_by_bell": "2026-12-26T09:30:53.966977+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:34.540058+00:00",
    "last_change_detected": null,
    "categories": [
     "prop"
@@ -4143,7 +4153,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open quantlane.com/open-positions (Prague prop trading firm): the open roles are drawn by script.",
-   "last_checked_by_bell": "2026-12-26T09:30:53.968412+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:34.544016+00:00",
    "last_change_detected": "2026-12-02T23:16:09.881497+00:00",
    "categories": [
     "prop"
@@ -4155,7 +4165,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open rainbowenergy.com/Careers (power, gas and fuels marketer and trader, Bismarck ND / Houston): its 'Job Postings' section said 'There are currently no job openings' on 2026-12-02.",
-   "last_checked_by_bell": "2026-12-26T09:30:53.969938+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:34.549304+00:00",
    "last_change_detected": "2026-12-02T23:16:09.887080+00:00",
    "categories": [
     "commodities"
@@ -4275,7 +4285,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open saracenenergy.com/careers.html (Houston power trader, FTR/congestion): it names no roles, only 'Contact Human Resources at humanresources@saracenenergy.com'.",
-   "last_checked_by_bell": "2026-12-26T09:30:54.260482+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:34.811954+00:00",
    "last_change_detected": "2026-12-02T23:16:10.415588+00:00",
    "categories": [
     "commodities"
@@ -4287,7 +4297,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Sarpen Quant Investments (S\u00e3o Paulo, AI/algorithmic multimarket fund) posts no roles: its site footer says 'QUER TRABALHAR AQUI? Envie seu curr\u00edculo e LinkedIn para o e-mail: vagas@sarpen.com.br'.",
-   "last_checked_by_bell": "2026-12-26T09:30:54.262129+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:34.817913+00:00",
    "last_change_detected": "2026-12-02T23:16:10.421321+00:00",
    "categories": [
     "quant_fund"
@@ -4299,7 +4309,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Open scalptrade.com/careers (Chicago options/ETP prop firm): the page is generic text with no roles or application link on 2026-12-02.",
-   "last_checked_by_bell": "2026-12-26T09:30:54.263600+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:34.820737+00:00",
    "last_change_detected": "2026-12-02T23:16:10.426915+00:00",
    "categories": [
     "prop"
@@ -4311,7 +4321,7 @@
    "kind": "manual",
    "stage": null,
    "why": "ScottishPower's graduate programme search (scottishpower.com/pages/graduate_programme_search.aspx): its 2027 graduate roles (Business/Economics, Risk Management, Data Analytics among them; Glasgow, Cambuslang, Edinburgh Park) close 3 January 2027; look for Energy Management (trading) placements.",
-   "last_checked_by_bell": "2026-12-26T09:31:35.307047+00:00",
+   "last_checked_by_bell": "2026-12-26T10:01:08.533893+00:00",
    "last_change_detected": "2026-12-02T23:44:28.612935+00:00",
    "categories": [
     "commodities"
@@ -4335,7 +4345,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Sembcorp Energy UK's graduate page (sembcorp.com/uk/careers/apply-for-opportunities/graduate-opportunities/): look for the Graduate Energy Trader role (shift trading desk, Wilton International, Teesside), usually advertised in the autumn-spring graduate season.",
-   "last_checked_by_bell": "2026-12-26T09:31:35.303418+00:00",
+   "last_checked_by_bell": "2026-12-26T10:01:08.530715+00:00",
    "last_change_detected": "2026-12-02T23:44:28.601565+00:00",
    "categories": [
     "commodities"
@@ -4504,7 +4514,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Tenaska's UKG job board (linked from tenaska.com/careers): look for student roles at its trading arms, Tenaska Marketing Ventures (gas, Omaha) and Tenaska Power Services (Arlington/Irving TX).",
-   "last_checked_by_bell": "2026-12-26T09:31:13.018137+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:44.889563+00:00",
    "last_change_detected": "2026-12-02T23:16:29.087915+00:00",
    "categories": [
     "commodities"
@@ -4564,7 +4574,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Tradebot's careers page: it says hiring resumes in August 2027 for the Summer 2028 internship; check then for the opening and how to apply (resumes with GPA and ACT to its work@ address meanwhile).",
-   "last_checked_by_bell": "2026-12-26T09:31:13.019721+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:44.892809+00:00",
    "last_change_detected": "2026-12-02T23:16:29.093917+00:00",
    "categories": [
     "prop"
@@ -4576,7 +4586,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Tradition's 'Launching your career' page: no job list; graduates and trainee brokers apply by emailing a CV to LDNTrading@tradition.com (London).",
-   "last_checked_by_bell": "2026-12-26T09:31:16.500926+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:49.037699+00:00",
    "last_change_detected": "2026-12-02T23:43:44.589286+00:00",
    "categories": [
     "market_infra"
@@ -4612,7 +4622,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Ubiquant (\u4e5d\u5764\u6295\u8d44)'s Moka campus portal, linked from ubiquant.com/website/career: look for \u68a7\u6850\u8ba1\u5212 (new-grad campus programme) and \u5b9e\u4e60\u751f (intern) roles; Beijing (\u6e05\u534e\u79d1\u6280\u56ed) and Shanghai (\u5317\u5916\u6ee9\u6765\u798f\u58eb).",
-   "last_checked_by_bell": "2026-12-26T09:31:13.027178+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:44.913291+00:00",
    "last_change_detected": "2026-12-02T23:16:29.122449+00:00",
    "categories": [
     "quant_fund"
@@ -4648,7 +4658,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Volant Trading's site (one page, Work Here section): it says it is hiring entry-level and experienced software developers and traders in Hong Kong; applications by email to careers@volanttrading.com.",
-   "last_checked_by_bell": "2026-12-26T09:31:13.021264+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:44.895093+00:00",
    "last_change_detected": "2026-12-02T23:16:29.099599+00:00",
    "categories": [
     "prop"
@@ -4684,7 +4694,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Whistler Trading's careers page, Open Positions: roles grouped by city (Gurugram, Surrey BC/Vancouver, Dublin); applications by email to hello@whistlertrading.com or on a Vancouver role page.",
-   "last_checked_by_bell": "2026-12-26T09:31:13.022723+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:44.900085+00:00",
    "last_change_detected": "2026-12-02T23:16:29.105338+00:00",
    "categories": [
     "prop"
@@ -4696,7 +4706,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Woorton (Paris crypto market maker): its site has no careers page; the footer's careers link, woorton.welcomekit.co, answered No career website on 2026-12-02.",
-   "last_checked_by_bell": "2026-12-26T09:31:13.025623+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:44.907992+00:00",
    "last_change_detected": "2026-12-02T23:16:29.116898+00:00",
    "categories": [
     "crypto_mm"
@@ -4708,7 +4718,7 @@
    "kind": "manual",
    "stage": null,
    "why": "XBTO's careers page: its See open roles button goes to LinkedIn only.",
-   "last_checked_by_bell": "2026-12-26T09:31:13.024214+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:44.902685+00:00",
    "last_change_detected": "2026-12-02T23:16:29.111121+00:00",
    "categories": [
     "crypto_mm"
@@ -4732,7 +4742,7 @@
    "kind": "manual",
    "stage": null,
    "why": "Yanfu (\u884d\u590d\u6295\u8d44)'s Feishu jobs portal: quant roles marked \u53ef\u5b9e\u4e60 (open to interns), all Shanghai; no separate campus portal.",
-   "last_checked_by_bell": "2026-12-26T09:31:13.028577+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:44.920657+00:00",
    "last_change_detected": "2026-12-02T23:16:29.127921+00:00",
    "categories": [
     "quant_fund"
@@ -4756,7 +4766,7 @@
    "kind": "manual",
    "stage": null,
    "why": "\u00d8rsted's careers pages (orsted.com/en/careers, vacancies list): look for UK graduate programmes and internships (London, Manchester); Azure WAF blocks automated reads.",
-   "last_checked_by_bell": "2026-12-26T09:31:13.299271+00:00",
+   "last_checked_by_bell": "2026-12-26T10:00:45.174680+00:00",
    "last_change_detected": "2026-12-02T23:43:27.155413+00:00",
    "categories": [
     "commodities"
@@ -10669,7 +10679,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-26T10:00"
+   "read": "2026-12-26T10:05"
   },
   {
    "firm": "Bridgewater",
@@ -12528,7 +12538,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-26T09:59"
+   "read": "2026-12-26T10:02"
   },
   {
    "firm": "Glencore UK",
@@ -13473,7 +13483,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-26T09:59"
+   "read": "2026-12-26T10:02"
   },
   {
    "firm": "Jump Crypto",
@@ -13489,14 +13499,14 @@
    "stage": "graduate",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-26T09:59"
+   "read": "2026-12-26T10:02"
   },
   {
    "firm": "Jump Trading",
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-26T09:59"
+   "read": "2026-12-26T10:02"
   },
   {
    "firm": "Jump Trading",
@@ -14164,7 +14174,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-26T09:59"
+   "read": "2026-12-26T10:02"
   },
   {
    "firm": "Marshall Wace",
@@ -15702,7 +15712,7 @@
    "stage": "intern",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-26T09:30"
+   "read": "2026-12-26T10:00"
   },
   {
    "firm": "Readystate Asset Management",
@@ -17374,7 +17384,7 @@
    "stage": "spring",
    "cycle": 2027,
    "state": "unseen",
-   "read": "2026-12-26T09:59"
+   "read": "2026-12-26T10:02"
   },
   {
    "firm": "WorldQuant",
